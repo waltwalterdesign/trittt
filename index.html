@@ -1,0 +1,3066 @@
+<!doctype html>
+<html lang="lv" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trittt · Sašņorē ciešāk. Ejam. Ikdienas staigāšanas ritms</title>
+  <meta name="description"
+    content="Staigāšana bez sporta drāmas un ekrāna trokšņa. Novelc austiņas, atdod kājām pašsaprotamo ritmu un pārspēj vakardienas sevi. Kluss Android pavadonis (0 €)." />
+  <meta property="og:title" content="Trittt · Sašņorē ciešāk. Ejam." />
+  <meta property="og:description"
+    content="Kustībai nav jābūt dārgam sporta varoņdarbam. Klusuma spēks, mierīgs sarunas temps un sarunas kopsolī katru dienu." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0A261B" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo/Logomark.svg" />
+
+  <link rel="preload" as="font" href="./assets/fonts/Sk-Modernist-Regular.otf" type="font/otf" crossorigin />
+  <link rel="preload" as="image" href="./assets/images/Move.gif" fetchpriority="high" />
+  <link rel="preload" as="image" href="./assets/images/kiwi-stand.png" fetchpriority="high" />
+  <link rel="preload" as="image" href="./assets/logo/Full_logo_white_center.svg" fetchpriority="high" />
+  <link rel="preload" as="image" href="./assets/video/trittt-hero-poster.jpg" fetchpriority="high" />
+
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://trittt.lv/#organization",
+            "name": "Trittt",
+            "url": "https://trittt.lv",
+            "description": "Latvijā radīta ikdienas staigāšanas un kustības filozofija ar klusu, bezsaistes Android pavadoni bez reklāmām, konta un izsekošanas.",
+            "areaServed": "LV"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://trittt.lv/#app",
+            "name": "Trittt",
+            "operatingSystem": "Android 8.0+",
+            "applicationCategory": "HealthApplication",
+            "softwareVersion": "1.0",
+            "fileSize": "20MB",
+            "inLanguage": "lv",
+            "permissions": "android.permission.ACTIVITY_RECOGNITION",
+            "description": "Kluss bezsaistes Android pavadonis ikdienas pastaigām: četri pārskatāmi ekrāni, sākumekrāna logrīks, lokāla gadu vēsture un mierīgs apkārtmēru pārskats.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            },
+            "publisher": {
+              "@id": "https://trittt.lv/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://trittt.lv/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Vai parasta staigāšana tiešām dod rezultātu bez sporta zāles?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jā, jo galvenais ir regularitāte, nevis viens smags treniņš mēnesī. Raita pastaiga sarunas tempā (tā sauktajā Zone 2 ritmā) neprasa atjaunošanās dienas un saudzē ceļgalus, tāpēc to vari atkārtot katru dienu. Trīs īsi posmi dienā gada laikā sakrāj simtiem kilometru un pakāpeniski sakārto gan pašsajūtu, gan formu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Kāpēc Trittt iesaka iet bez austiņām?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pēc astoņām stundām sapulcēs, sarakstēs un ziņu lentēs galva jau ir pārpildīta ar svešām balsīm. Ja pastaigā uzliekam vēl vienu podkāstu, prāts turpina strādāt tajā pašā režīmā. Pamēģini vismaz pirmās desmit minūtes iet klusumā. Tā ir vienkārša un tūlītēja atelpa galvai visas dienas garumā."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Cik daudz dienā jānoiet? Vai obligāti vajag 10 000 soļu?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nav nekāda obligāta skaitļa, un nav jau līdz Aglonai jāiet. Ja vakar nogāji 4 000 soļu un šodien 5 000, tu jau esi uzvarējis. Sāc ar diviem kilometriem kājām takša vai nomas skūtera vietā vai pasauc kādu līdzi vakara lokam ar vienu vārdu: „Ejam!”"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Kā uzstādīt Trittt lietotni (APK), un vai tā ir droša?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lejupielādē Trittt_V1.0.apk un atver to tālruņa paziņojumos vai failu pārvaldniekā. Ja Android prasa atļauju instalēt lietotni no pārlūka, apstiprini to vienreiz iestatījumos. Lietotne prasa tikai piekļuvi tālruņa soļu sensoram (ACTIVITY_RECOGNITION), un tai vispār nav piekļuves internetam."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Vai Trittt darbojas bez interneta un neizlādē akumulatoru?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jā, lietotne darbojas pilnībā bezsaistē: mežā, pie jūras vai ceļā bez Wi-Fi un mobilajiem datiem. Trittt izmanto tikai tālrunī iebūvēto soļu sensoru, nevis fona GPS izsekošanu, tāpēc akumulatora patēriņš ikdienā ir pavisam niecīgs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Vai jāveido konts, un kur paliek mani dati?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Konts nav vajadzīgs: mēs neprasām ne vārdu, ne e-pastu. Visa tava soļu vēsture, foto kartītes un mērījumi paliek tikai tava tālruņa atmiņā. Nav reklāmu, nav mākoņa serveru un nav izsekotāju."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @font-face {
+        font-family: 'Sk-Modernist';
+        src: url('./assets/fonts/Sk-Modernist-Regular.otf') format('opentype');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @layer base {
+        :root {
+          --color-logo: #1EC960;
+          --color-jade: #227E5A;
+          --color-kiwi: #18E762;
+          --color-dew: #E9FFED;
+          --color-pine: #0A261B;
+
+          /* Trittt Android App Tactile Surface & Elevation Tokens */
+          --app-canvas-light: #E9FFED;
+          --app-card-surface: rgba(255, 255, 255, 0.78);
+          --app-card-surface-hover: rgba(255, 255, 255, 0.92);
+          --app-card-dark-surface: linear-gradient(180deg, rgba(34, 126, 90, 0.2) 0%, rgba(10, 38, 27, 0.82) 100%);
+
+          --shadow-app-card: 0 12px 30px -14px rgba(10, 38, 27, 0.14), 0 2px 8px -2px rgba(10, 38, 27, 0.06);
+          --shadow-app-card-hover: 0 20px 38px -14px rgba(10, 38, 27, 0.2), 0 4px 12px -4px rgba(30, 201, 96, 0.16);
+          --shadow-app-pill: 0 8px 22px -10px rgba(10, 38, 27, 0.18), 0 1px 4px rgba(10, 38, 27, 0.06);
+          --shadow-app-dark: 0 18px 40px -18px rgba(0, 0, 0, 0.52);
+          --shadow-cta-glow: 0 10px 26px -10px rgba(24, 231, 98, 0.42);
+          --shadow-ring-glow: 0 6px 18px -6px rgba(30, 201, 96, 0.34);
+
+          --ease-calm: cubic-bezier(0.2, 0, 0, 1);
+          --dur-fast: 150ms;
+          --dur-normal: 240ms;
+          --header-h: 64px;
+        }
+
+        *,
+        *::before,
+        *::after {
+          font-style: normal !important;
+          font-synthesis: none;
+        }
+
+        html {
+          scroll-behavior: smooth;
+          scroll-padding-top: 63px;
+          font-family: 'Sk-Modernist', system-ui, -apple-system, sans-serif;
+          font-weight: 400;
+          overflow-x: clip;
+          max-width: 100%;
+        }
+
+        body {
+          background-color: #0A261B;
+          color: #E9FFED;
+          font-family: 'Sk-Modernist', system-ui, -apple-system, sans-serif;
+          font-weight: 400;
+          overflow-x: clip;
+          max-width: 100%;
+        }
+
+        button:focus-visible,
+        a:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        summary:focus-visible {
+          outline: 2px solid #18E762;
+          outline-offset: 3px;
+        }
+
+        .surface-light button:focus-visible,
+        .surface-light a:focus-visible,
+        .surface-light input:focus-visible,
+        .surface-light textarea:focus-visible,
+        .surface-light summary:focus-visible {
+          outline: 2px solid #1EC960;
+          outline-offset: 3px;
+        }
+      }
+    </style>
+
+  <style>
+    /* =========================
+       * TRITTT ANDROID APP UI SYSTEM
+       * ========================= */
+
+    /* Uniform flat Morning Dew Mint #E9FFED canvas, zero seams between light sections & stencils */
+    .app-surface-light {
+      background-color: #E9FFED;
+    }
+
+    /* Tactile elevated rounded app card (light mode) */
+    .trittt-app-card {
+      background-color: var(--app-card-surface);
+      border: 1px solid rgba(34, 126, 90, 0.14);
+      border-radius: 1.75rem;
+      box-shadow: var(--shadow-app-card);
+      transition:
+        transform var(--dur-normal) var(--ease-calm),
+        box-shadow var(--dur-normal) var(--ease-calm),
+        background-color var(--dur-normal) var(--ease-calm),
+        border-color var(--dur-normal) var(--ease-calm);
+    }
+
+    .trittt-app-card:hover {
+      transform: translateY(-2px);
+      background-color: var(--app-card-surface-hover);
+      border-color: rgba(30, 201, 96, 0.42);
+      box-shadow: var(--shadow-app-card-hover);
+    }
+
+    /* Tactile elevated rounded app card (dark pine mode) */
+    .trittt-app-card-dark {
+      background: var(--app-card-dark-surface);
+      border: 1px solid rgba(233, 255, 237, 0.12);
+      border-radius: 1.75rem;
+      box-shadow: var(--shadow-app-dark);
+      transition:
+        transform var(--dur-normal) var(--ease-calm),
+        border-color var(--dur-normal) var(--ease-calm),
+        box-shadow var(--dur-normal) var(--ease-calm);
+    }
+
+    .trittt-app-card-dark:hover {
+      transform: translateY(-2px);
+      border-color: rgba(24, 231, 98, 0.48);
+      box-shadow: 0 22px 44px -18px rgba(0, 0, 0, 0.62);
+    }
+
+    /* App signature circular green-ring badge (5.29 km / 63 min / calendar ring style) */
+    .trittt-ring-badge {
+      border: 2.5px solid #1EC960;
+      background-color: rgba(255, 255, 255, 0.9);
+      box-shadow: var(--shadow-ring-glow);
+    }
+
+    .trittt-ring-badge-dark {
+      border: 2.5px solid #18E762;
+      background-color: rgba(10, 38, 27, 0.85);
+      box-shadow: 0 6px 18px -6px rgba(24, 231, 98, 0.36);
+    }
+
+    /* App signature floating capsule button (IESTATĪJUMI / IZVEIDOT FOTO STĀSTU style) */
+    .trittt-app-pill {
+      background-color: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(34, 126, 90, 0.14);
+      border-radius: 9999px;
+      box-shadow: var(--shadow-app-pill);
+      transition:
+        transform var(--dur-fast) var(--ease-calm),
+        background-color var(--dur-fast) var(--ease-calm),
+        border-color var(--dur-fast) var(--ease-calm),
+        box-shadow var(--dur-fast) var(--ease-calm);
+    }
+
+    .trittt-app-pill:hover {
+      transform: translateY(-1px);
+      background-color: #E9FFED;
+      border-color: #1EC960;
+      box-shadow: var(--shadow-app-card-hover);
+    }
+
+    /* App signature modal sheet */
+    .trittt-modal-sheet {
+      background-color: #E9FFED;
+      border: 1px solid rgba(34, 126, 90, 0.24);
+      border-radius: 1.75rem;
+      box-shadow: 0 30px 70px -18px rgba(10, 38, 27, 0.62);
+    }
+
+    /* Frameless floating drop-shadows for transparent PNG mockups & cutouts */
+    .trittt-float-phone {
+      filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.56)) drop-shadow(0 4px 10px rgba(24, 231, 98, 0.08));
+      transition: transform var(--dur-normal) var(--ease-calm), filter var(--dur-normal) var(--ease-calm);
+    }
+
+    .trittt-float-phone:hover {
+      transform: translateY(-4px) scale(1.015);
+      filter: drop-shadow(0 30px 42px rgba(0, 0, 0, 0.64)) drop-shadow(0 6px 14px rgba(24, 231, 98, 0.14));
+    }
+
+    .trittt-hero-phone-tilt {
+      transform: perspective(1000px) translate3d(0, var(--phone-y, 0px), 0) rotate(var(--phone-rot, 52deg)) rotateX(var(--phone-rx, 0deg)) rotateY(var(--phone-ry, 0deg)) scale(1.06);
+      filter: drop-shadow(0 26px 38px rgba(0, 0, 0, 0.58)) drop-shadow(0 4px 12px rgba(24, 231, 98, 0.10));
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), filter var(--dur-normal) var(--ease-calm);
+      will-change: transform;
+    }
+
+    .trittt-hero-phone-tilt:hover {
+      transform: perspective(1000px) translate3d(0, calc(var(--phone-y, 0px) - 5px), 0) rotate(var(--phone-rot, 52deg)) rotateX(var(--phone-rx, 0deg)) rotateY(var(--phone-ry, 0deg)) scale(1.09);
+      filter: drop-shadow(0 32px 44px rgba(0, 0, 0, 0.66)) drop-shadow(0 6px 16px rgba(24, 231, 98, 0.16));
+    }
+
+    .trittt-cta-glow {
+      box-shadow: var(--shadow-cta-glow);
+    }
+
+    details>summary {
+      list-style: none;
+    }
+
+    details>summary::-webkit-details-marker {
+      display: none;
+    }
+
+    /* =========================
+       * VIEWPORT-FIT SECTION RHYTHM
+       * Guarantees every anchored section starts flush right below the 64px header (no double offset)
+       * ========================= */
+    .viewport-section {
+      scroll-margin-top: 0;
+    }
+
+    @media (min-width: 1024px) {
+      .viewport-section {
+        min-height: calc(100svh - var(--header-h));
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+
+    /* =========================
+     * 8PT OPTICAL VERTICAL RHYTHM (TRUE VISUAL 1 : 2 RATIO)
+     * Accounts for heading/body line-height leading so visual gap (Text -> Card/CTA) is truly 2x (Heading -> Text):
+     * Mobile / Tablet / Compact Laptop: x = 8px  (optical ~20px), 2x = 36px (optical ~41px)
+     * Desktop (>=1024px, >820px h):     x = 12px (optical ~26px), 2x = 48px (optical ~54px)
+     * Card level (all screens):         x = 6px  (optical ~10px), 2x = 20px (optical ~22px)
+     * ========================= */
+    :root {
+      --space-x: 8px;
+      --space-2x: 36px;
+      --space-card-x: 6px;
+      --space-card-2x: 20px;
+      --section-py: 48px;
+      --section-px: 20px;
+    }
+
+    @media (min-width: 640px) {
+      :root {
+        --section-py: 64px;
+        --section-px: 32px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      :root {
+        --space-x: 12px;
+        --space-2x: 48px;
+        --section-py: 80px;
+        --section-px: 48px;
+      }
+    }
+
+    .section-pad {
+      padding-top: var(--section-py);
+      padding-bottom: var(--section-py);
+      padding-left: var(--section-px);
+      padding-right: var(--section-px);
+    }
+
+    .section-pad-top-wide {
+      padding-top: calc(var(--section-py) * 2);
+      padding-bottom: 0;
+    }
+
+    .section-pad-no-bottom {
+      padding-top: var(--section-py);
+      padding-bottom: 0;
+      padding-left: var(--section-px);
+      padding-right: var(--section-px);
+    }
+
+    .rhythm-x {
+      margin-top: var(--space-x);
+    }
+
+    .rhythm-2x {
+      margin-top: var(--space-2x);
+    }
+
+    .rhythm-2x-bottom {
+      margin-bottom: var(--space-2x);
+    }
+
+    .rhythm-card-x {
+      margin-top: var(--space-card-x);
+    }
+
+    .rhythm-card-2x {
+      margin-top: var(--space-card-2x);
+    }
+
+    /* Compact vertical tuning for standard 720p–800p laptop viewports at 100% zoom (optical 1:2 ratio: 8px / 36px) */
+    @media (min-width: 1024px) and (max-height: 820px) {
+      :root {
+        --space-x: 8px;
+        --space-2x: 36px;
+        --section-py: 40px;
+      }
+
+      .laptop-compact-phone {
+        max-height: 300px !important;
+      }
+
+      .laptop-compact-hero-phone {
+        max-height: 470px !important;
+      }
+    }
+
+    /* =========================
+     * TRITTT "SOLIS" MOTION & INTERACTIVITY SYSTEM
+     * Organic walking-cadence reveals, forest parallax, tactile 3D tilt & active scroll spy
+     * ========================= */
+    @keyframes tritttHeroRise {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 22px, 0);
+        filter: blur(4px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes tritttScrollPulse {
+
+      0%,
+      100% {
+        transform: translateY(0);
+        opacity: 0.45;
+      }
+
+      50% {
+        transform: translateY(7px);
+        opacity: 1;
+      }
+    }
+
+    .hero-enter-1 {
+      animation: tritttHeroRise 820ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .hero-enter-2 {
+      animation: tritttHeroRise 820ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+    }
+
+    .hero-enter-3 {
+      animation: tritttHeroRise 820ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+    }
+
+    .trittt-scroll-dot {
+      animation: tritttScrollPulse 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    /* Active nav link indicator */
+    .nav-link-item {
+      position: relative;
+    }
+
+    .nav-link-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 9999px;
+      background-color: #18E762;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link-item.is-active {
+      color: #18E762;
+    }
+
+    .nav-link-item.is-active::after {
+      transform: scaleX(1);
+    }
+
+    /* Fog-lifting editorial scroll reveals (progressive enhancement via html.trittt-motion-ready) */
+    html.trittt-motion-ready .trittt-reveal {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0) scale(0.98);
+      filter: blur(4px);
+      transition:
+        opacity 760ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 820ms cubic-bezier(0.22, 1, 0.36, 1),
+        filter 760ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+      will-change: opacity, transform, filter;
+    }
+
+    html.trittt-motion-ready .trittt-reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, var(--float-y, 0px), 0) scale(1);
+      filter: blur(0);
+      will-change: auto;
+    }
+
+    /* Inner-window scroll parallax for wide editorial photo banners */
+    .trittt-parallax-img {
+      transform: translate3d(0, var(--py, 0px), 0) scale(1.12);
+      will-change: transform;
+    }
+
+    /* Subtle float parallax for 4 showcase phones */
+    .trittt-phone-float-wrap.is-visible {
+      transition: opacity 760ms cubic-bezier(0.22, 1, 0.36, 1), filter 760ms cubic-bezier(0.22, 1, 0.36, 1), transform 180ms linear;
+    }
+
+    /* Tactile 3D perspective tilt + soft mint cursor spotlight on desktop hover cards */
+    @media (hover: hover) and (pointer: fine) {
+      .trittt-tilt-card {
+        position: relative;
+        transform-style: preserve-3d;
+        transition:
+          transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1),
+          border-color 320ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .trittt-tilt-card::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        z-index: 15;
+        opacity: 0;
+        background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%),
+            rgba(24, 231, 98, 0.14),
+            rgba(233, 255, 237, 0.04) 42%,
+            transparent 72%);
+        transition: opacity 280ms ease;
+      }
+
+      .trittt-tilt-card:hover::after {
+        opacity: 1;
+      }
+
+      html .trittt-tilt-card.is-tilting,
+      html.trittt-motion-ready .trittt-reveal.is-visible.trittt-tilt-card.is-tilting {
+        transition: transform 80ms linear, box-shadow 260ms ease, border-color 260ms ease;
+        transform: perspective(900px) rotateX(var(--tilt-rx, 0deg)) rotateY(var(--tilt-ry, 0deg)) translate3d(0, -4px, 0);
+      }
+    }
+
+    /* Magnetic subtle cursor pull for primary CTAs */
+    .trittt-magnetic {
+      will-change: transform;
+    }
+
+    /* Smooth FAQ answer reveal */
+    details.trittt-app-card[open]>div {
+      animation: tritttHeroRise 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* =========================
+     * WALKING KIWI PRELOADER (Move.gif step-cadence Left -> Center -> ease-in-out Full Logo)
+     * ========================= */
+    body.preloader-active {
+      overflow: hidden;
+    }
+
+    body.preloader-active .hero-enter-1,
+    body.preloader-active .hero-enter-2,
+    body.preloader-active .hero-enter-3 {
+      opacity: 0;
+      animation: none;
+    }
+
+    #trittt-preloader {
+      background-color: #0A261B;
+      transition: opacity 720ms ease-in-out;
+      will-change: opacity;
+    }
+
+    #trittt-preloader.is-exiting {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #preloader-kiwi-track {
+      transform: translate3d(calc(-50vw - 90px), 0, 0);
+      will-change: transform;
+    }
+
+    #preloader-kiwi-img,
+    #preloader-kiwi-stand {
+      opacity: 1;
+      transform: scale(1) translate3d(0, 0, 0);
+      transition: opacity 760ms ease-in-out, transform 760ms ease-in-out;
+      will-change: opacity, transform;
+    }
+
+    #preloader-full-logo {
+      opacity: 0;
+      transform: scale(0.94);
+      transition: opacity 820ms ease-in-out, transform 820ms ease-in-out;
+      will-change: opacity, transform;
+    }
+
+    #trittt-preloader.is-morphing #preloader-kiwi-img,
+    #trittt-preloader.is-morphing #preloader-kiwi-stand {
+      opacity: 0;
+      transform: scale(0.92) translate3d(0, -6px, 0);
+    }
+
+    #trittt-preloader.is-morphing #preloader-full-logo {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #trittt-preloader {
+        display: none !important;
+      }
+
+      body.preloader-active {
+        overflow: auto !important;
+      }
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      .hero-enter-1,
+      .hero-enter-2,
+      .hero-enter-3,
+      .trittt-scroll-dot,
+      details.trittt-app-card[open]>div {
+        animation: none !important;
+      }
+
+      html.trittt-motion-ready .trittt-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+
+      .trittt-parallax-img,
+      .trittt-phone-float-wrap,
+      .trittt-tilt-card,
+      .trittt-tilt-card.is-tilting {
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .trittt-app-card,
+      .trittt-app-card:hover,
+      .trittt-app-card-dark,
+      .trittt-app-card-dark:hover,
+      .trittt-app-pill,
+      .trittt-app-pill:hover,
+      .trittt-float-phone,
+      .trittt-float-phone:hover,
+      .trittt-hero-phone-tilt,
+      .trittt-hero-phone-tilt:hover {
+        transition: none;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body class="preloader-active bg-[#0A261B] text-[#E9FFED] antialiased selection:bg-[#18E762] selection:text-[#0A261B]">
+  <!-- WALKING KIWI PRELOADER (Calm walk from left to center, then smooth ease-in-out morph into Full Logo) -->
+  <div id="trittt-preloader" class="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden bg-[#0A261B]"
+    aria-label="Ielādē Trittt" role="status">
+    <div class="relative flex items-center justify-center w-full h-44 sm:h-52 px-6">
+      <div id="preloader-kiwi-track" class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <img id="preloader-kiwi-img" src="./assets/images/Move.gif" alt="Trittt kivi soļo"
+          class="h-20 sm:h-24 w-auto block select-none" />
+        <img id="preloader-kiwi-stand" src="./assets/images/kiwi-stand.png" alt="Trittt kivi apstājies centrā"
+          class="hidden h-20 sm:h-24 w-auto block select-none" />
+      </div>
+
+      <img id="preloader-full-logo" src="./assets/logo/Full_logo_white_center.svg" alt="Trittt, Ejam."
+        class="relative z-10 h-28 sm:h-36 w-auto block select-none" />
+    </div>
+  </div>
+
+  <div id="top" class="min-h-screen w-full max-w-full overflow-x-clip bg-[#0A261B] text-[#E9FFED]">
+    <!-- 1. NAVIGATION BAR (Transparent at top over Hero video, deep pine #0A261B pill-blur on scroll) -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-40 h-16 bg-transparent transition-colors duration-300">
+      <div
+        class="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 lg:gap-4">
+        <!-- Left links (Desktop & Landscape Tablet) -->
+        <nav aria-label="Galvenā navigācija, kreisā puse"
+          class="hidden md:flex min-w-0 items-center justify-end gap-3.5 lg:gap-7 pr-2 lg:pr-6">
+          <a href="#ka-sakt" data-nav-section="ka-sakt"
+            class="nav-link-item text-[15px] lg:text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            Kā sākt
+          </a>
+          <a href="#blogs" data-nav-section="blogs"
+            class="nav-link-item text-[15px] lg:text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            Blogs
+          </a>
+          <a href="#aplikacija" data-nav-section="aplikacija"
+            class="nav-link-item hidden lg:inline-block text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            Lietotne
+          </a>
+        </nav>
+
+        <!-- Mobile left spacer -->
+        <div class="md:hidden" aria-hidden="true"></div>
+
+        <!-- Center Brand: Official Secondary Logo (White Center) with smooth zoom hover -->
+        <a href="#top" class="flex items-center justify-center shrink-0 group py-1" aria-label="Trittt, uz sākumu">
+          <img src="./assets/logo/Secondary_logo_white_center.svg" alt="Trittt"
+            class="h-10 sm:h-11 w-auto block transition-transform duration-200 group-hover:scale-105" />
+        </a>
+
+        <!-- Right links + Compact App-Style Pill CTA (Desktop & Landscape Tablet) -->
+        <nav aria-label="Galvenā navigācija, labā puse"
+          class="hidden md:flex min-w-0 items-center justify-start gap-3.5 lg:gap-7 pl-2 lg:pl-6">
+          <a href="#par-mums" data-nav-section="par-mums"
+            class="nav-link-item text-[15px] lg:text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            Par Trittt
+          </a>
+          <a href="#buj" data-nav-section="buj"
+            class="nav-link-item hidden lg:inline-block text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            BUJ
+          </a>
+          <a href="#kontakti" data-nav-section="kontakti"
+            class="nav-link-item text-[15px] lg:text-[16px] leading-[24px] text-[#E9FFED] hover:text-[#18E762] transition-colors whitespace-nowrap shrink-0 py-1">
+            Kontakti
+          </a>
+          <button type="button" data-open-apk data-track="apk_modal_open" data-track-meta="nav"
+            class="ml-auto bg-[#18E762] hover:bg-[#E9FFED] text-[#0A261B] text-[15px] lg:text-[16px] leading-[24px] px-3.5 lg:px-4 py-1.5 rounded-full transition-colors whitespace-nowrap shrink-0 cursor-pointer trittt-cta-glow">
+            Lietotne
+          </button>
+        </nav>
+
+        <!-- Mobile Hamburger Trigger -->
+        <div class="md:hidden flex justify-end">
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer"
+            aria-label="Atvērt izvēlni"
+            class="w-10 h-10 rounded-full bg-[#0A261B]/60 border border-[#227E5A]/80 flex items-center justify-center text-[#E9FFED] hover:border-[#18E762] hover:text-[#18E762] transition-colors cursor-pointer">
+            <svg id="mobile-icon-menu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+            <svg id="mobile-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer (App-style rounded floating surface) -->
+      <nav id="mobile-nav-drawer" aria-label="Mobilā navigācija"
+        class="hidden md:hidden bg-[#0A261B]/98 backdrop-blur-md border-b border-[#227E5A]/50 px-5 py-4 space-y-1 shadow-[0_20px_40px_rgba(0,0,0,0.5)]">
+        <a href="#ka-sakt"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          Kā sākt
+        </a>
+        <a href="#blogs"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          Blogs
+        </a>
+        <a href="#aplikacija"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          Lietotne
+        </a>
+        <a href="#par-mums"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          Par Trittt
+        </a>
+        <a href="#buj"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          BUJ
+        </a>
+        <a href="#kontakti"
+          class="mobile-nav-link block py-2.5 px-3 rounded-2xl text-[20px] leading-[28px] text-[#E9FFED] hover:bg-[#227E5A]/25 hover:text-[#18E762] transition-colors">
+          Kontakti
+        </a>
+        <div class="pt-3">
+          <button type="button" data-open-apk data-track="apk_modal_open" data-track-meta="mobile_nav"
+            class="w-full bg-[#18E762] hover:bg-[#E9FFED] text-[#0A261B] py-3 px-5 rounded-full text-[20px] leading-[28px] transition-colors flex items-center justify-center gap-2 cursor-pointer trittt-cta-glow">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" x2="12" y1="15" y2="3"></line>
+            </svg>
+            <span>Lejupielādēt APK</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="w-full max-w-full overflow-x-clip">
+      <!-- 2. HERO SECTION (Exact 100svh viewport framing on all screens) -->
+      <section id="hero-section" data-testid="hero-section" data-active-chapter="takas" data-video-state="playing"
+        class="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden bg-[#0A261B]">
+        <!-- Ambient Walking Video Background -->
+        <div id="hero-parallax-bg" class="absolute inset-0 z-0 will-change-transform">
+          <video id="hero-video" data-testid="hero-video" autoplay muted loop playsinline preload="metadata"
+            poster="./assets/video/trittt-hero-poster.jpg"
+            aria-label="Pastaigu video: iešana pa meža takām, pastaiga gar jūru un soļi pa pilsētu"
+            class="w-full h-full object-cover object-center scale-[1.04]">
+            <source src="./assets/video/trittt-hero-walk.webm" type="video/webm" />
+            <source src="./assets/video/trittt-hero-walk.mp4" type="video/mp4" />
+          </video>
+
+          <img id="hero-poster-fallback" src="./assets/images/scene-forest.jpg"
+            alt="Latvijas pastaigu ainava rīta miglā" class="hidden w-full h-full object-cover object-[50%_25%]" />
+          <div id="hero-solid-fallback" class="hidden w-full h-full bg-[#0A261B]"></div>
+
+          <!-- Lighter Atmospheric Dark Pine Overlay -->
+          <div class="absolute inset-0 pointer-events-none"
+            style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.42) 0%, rgba(10, 38, 27, 0.30) 50%, rgba(10, 38, 27, 0.56) 100%);">
+          </div>
+        </div>
+
+        <!-- Official Responsive Layered Forest Silhouette PNG on Hero (z-[5]) -->
+        <div class="absolute -bottom-px inset-x-0 h-2 bg-[#0A261B] pointer-events-none z-[4]" aria-hidden="true"></div>
+        <picture class="absolute -bottom-px inset-x-0 w-full pointer-events-none select-none z-[5]" aria-hidden="true">
+          <source media="(min-width: 1024px)"
+            srcset="./assets/images/responsive/desktop/Trittt_Hero_Forest_desktop.png" />
+          <source media="(min-width: 640px)" srcset="./assets/images/responsive/tablet/Trittt_Hero_Forest_tablet.png" />
+          <img src="./assets/images/responsive/mobile/Trittt_Hero_Forest_mobile.png" alt="" decoding="async"
+            class="w-full h-auto block" />
+        </picture>
+
+        <!-- Hero Copy & Primary CTAs (centered cleanly above the trees) -->
+        <div id="hero-parallax-content"
+          class="relative z-10 my-auto max-w-5xl mx-auto px-5 sm:px-6 pt-20 pb-20 sm:pt-24 sm:pb-24 text-center will-change-transform">
+          <h1
+            class="hero-enter-1 text-[36px] leading-[44px] sm:text-[56px] sm:leading-[64px] lg:text-[60px] lg:leading-[68px] xl:text-[76px] xl:leading-[84px] lg:whitespace-nowrap tracking-tight text-[#E9FFED] [text-wrap:balance] drop-shadow-[0_2px_18px_rgba(10,38,27,0.72)]">
+            <span id="hero-headline-text" class="inline-block transition-all duration-500 ease-out">Izej izvēdināt
+              galvu<span class="text-[#18E762]">.</span></span>
+          </h1>
+
+          <p
+            class="hero-enter-2 rhythm-x max-w-xl mx-auto text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED] drop-shadow-[0_2px_12px_rgba(10,38,27,0.75)]">
+            Svaigs gaiss, mierīgs solis un brīva elpa. Ikdienas pastaiga sakārto domas un dod spēku visai dienai.
+          </p>
+
+          <div class="hero-enter-3 rhythm-2x flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+            <a href="#aplikacija" data-track="hero_primary_cta" data-track-meta="scroll_to_app"
+              class="trittt-magnetic w-full sm:w-auto bg-[#18E762] hover:bg-[#E9FFED] hover:-translate-y-0.5 text-[#0A261B] px-8 py-3.5 rounded-full text-[20px] leading-[28px] transition-all whitespace-nowrap shrink-0 flex items-center justify-center gap-2.5 trittt-cta-glow">
+              <span>Apskatīt lietotni</span>
+            </a>
+
+            <a href="#blogs" data-track="hero_secondary_cta" data-track-meta="scroll_to_blog"
+              class="w-full sm:w-auto bg-[#0A261B]/55 backdrop-blur-md border border-[#E9FFED]/55 hover:border-[#18E762] text-[#E9FFED] hover:text-[#18E762] px-8 py-3.5 rounded-full text-[20px] leading-[28px] transition-colors whitespace-nowrap shrink-0 text-center">
+              Lasīt blogu
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle Breathing Scroll Cue above the forest horizon -->
+        <a id="hero-scroll-cue" href="#ka-sakt" aria-label="Ritināt uz nākamo sadaļu"
+          class="hidden sm:flex flex-col items-center gap-2 absolute bottom-7 left-1/2 -translate-x-1/2 z-10 text-[#E9FFED]/75 hover:text-[#18E762] transition-all duration-500">
+          <span class="w-5 h-8 rounded-full border border-[#E9FFED]/55 flex items-start justify-center p-1.5">
+            <span class="w-1 h-2 rounded-full bg-[#18E762] trittt-scroll-dot"></span>
+          </span>
+        </a>
+      </section>
+
+      <!-- 3. 4-POINT WALKING BENEFITS PHOTO CARDS (Full-bleed photography with dark pine bottom gradient) -->
+      <section aria-label="Staigāšanas ieguvumi" class="section-pad-no-bottom bg-[#0A261B] text-[#E9FFED]">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            <!-- Benefit Card 1 -->
+            <article
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] bg-[#0A261B] border border-[#E9FFED]/12 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.55)] flex flex-col justify-end">
+              <img src="./assets/images/benefit-galva.jpg"
+                alt="Gājējs no mugurpuses klusā Latvijas priežu mežā rīta miglā" loading="lazy" decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.04) 0%, rgba(10, 38, 27, 0.28) 46%, rgba(10, 38, 27, 0.94) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <h3 class="text-[20px] leading-[28px] text-[#E9FFED]">
+                  Skaidra galva bez trokšņa
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/85">
+                  Klusā pastaigā dienas steiga norimst, un domas pašas saliekas pa plauktiem.
+                </p>
+              </div>
+            </article>
+
+            <!-- Benefit Card 2 -->
+            <article
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] bg-[#0A261B] border border-[#E9FFED]/12 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.55)] flex flex-col justify-end">
+              <img src="./assets/images/benefit-energija.jpg"
+                alt="Gājējs raitā rīta solī gar upes taku rīta saules staros" loading="lazy" decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.04) 0%, rgba(10, 38, 27, 0.28) 46%, rgba(10, 38, 27, 0.94) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <h3 class="text-[20px] leading-[28px] text-[#E9FFED]">
+                  Vairāk enerģijas visai dienai
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/85">
+                  Raita kustība svaigā gaisā pamodina ķermeni dabiskāk par vēl vienu kafijas tasi.
+                </p>
+              </div>
+            </article>
+
+            <!-- Benefit Card 3 -->
+            <article
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] bg-[#0A261B] border border-[#E9FFED]/12 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.55)] flex flex-col justify-end">
+              <img src="./assets/images/benefit-briviba.jpg"
+                alt="Gājējs no mugurpuses soļo pa apgaismotu pilsētas parka aleju krēslā" loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.04) 0%, rgba(10, 38, 27, 0.28) 46%, rgba(10, 38, 27, 0.94) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <h3 class="text-[20px] leading-[28px] text-[#E9FFED]">
+                  Brīvība iet jebkurā laikā
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/85">
+                  Bez grafika, abonementa un pieraksta. Atver durvis un dodies, kad vien vēlies.
+                </p>
+              </div>
+            </article>
+
+            <!-- Benefit Card 4 -->
+            <article
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] bg-[#0A261B] border border-[#E9FFED]/12 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.55)] flex flex-col justify-end">
+              <img src="./assets/images/benefit-sarunas.jpg"
+                alt="Divi draugi no mugurpuses sarunājoties iet pa priežu meža taku pretī jūrai" loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.04) 0%, rgba(10, 38, 27, 0.28) 46%, rgba(10, 38, 27, 0.94) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <h3 class="text-[20px] leading-[28px] text-[#E9FFED]">
+                  Dzīvas sarunas svaigā gaisā
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/85">
+                  Ejot blakus pa taku vai ietvi, sarunas ar savējiem kļūst vieglākas un patiesākas.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. HOW TO START ("Kā sākt", Dark #0A261B, optically matched spacing with Benefits cards above) -->
+      <section id="ka-sakt" class="scroll-mt-0 section-pad bg-[#0A261B] text-[#E9FFED]">
+        <div class="max-w-6xl mx-auto w-full">
+          <div class="rhythm-2x-bottom max-w-2xl">
+            <h2
+              class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#E9FFED] [text-wrap:balance]">
+              Kā sākt
+            </h2>
+            <p class="rhythm-x text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]/80">
+              Četri praktiski padomi, kā sākt staigāt bez piespiešanās.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <!-- Card 1 -->
+            <article class="trittt-app-card-dark p-5 sm:p-6 flex items-start gap-4">
+              <div
+                class="w-12 h-12 rounded-full trittt-ring-badge-dark text-[#18E762] flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 4h3a2 2 0 0 1 2 2v14"></path>
+                  <path d="M2 20h3"></path>
+                  <path d="M13 20h9"></path>
+                  <path d="M10 12v.01"></path>
+                  <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[20px] leading-[28px] xl:text-[24px] xl:leading-[32px] text-[#E9FFED]">
+                  1. Noliec apavus pie durvīm
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/82">
+                  Sagatavo ērtus apavus un laika apstākļiem atbilstošu jaku jau iepriekšējā vakarā. Kad viss ir pa
+                  rokai, lēmums iziet ārā aizņem tikai dažas sekundes.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="trittt-app-card-dark p-5 sm:p-6 flex items-start gap-4">
+              <div
+                class="w-12 h-12 rounded-full trittt-ring-badge-dark text-[#18E762] flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="19" r="2"></circle>
+                  <circle cx="18" cy="5" r="2"></circle>
+                  <path d="M8 19h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[20px] leading-[28px] xl:text-[24px] xl:leading-[32px] text-[#E9FFED]">
+                  2. Sāc ar īsu loku
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/82">
+                  Pirmajai nedēļai izvēlies pazīstamu 15 minūšu maršrutu tepat ap māju vai tuvāko parku. Īsa un viegla
+                  pastaiga neizbiedē un ātrāk kļūst par ikdienas daļu.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="trittt-app-card-dark p-5 sm:p-6 flex items-start gap-4">
+              <div
+                class="w-12 h-12 rounded-full trittt-ring-badge-dark text-[#18E762] flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <polyline points="12 7 12 12 15.5 14"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[20px] leading-[28px] xl:text-[24px] xl:leading-[32px] text-[#E9FFED]">
+                  3. Pievieno esošam dienas ritmam
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/82">
+                  Piesaisti pastaigu brīdim, kas jau notiek katru dienu, piemēram, pēc rīta kafijas vai pusdienām. Vari
+                  arī izkāpt divas pieturas agrāk un atlikušo ceļu noiet kājām.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="trittt-app-card-dark p-5 sm:p-6 flex items-start gap-4">
+              <div
+                class="w-12 h-12 rounded-full trittt-ring-badge-dark text-[#18E762] flex items-center justify-center shrink-0"
+                aria-hidden="true">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12h4l2.5-6 4 12 2.5-6H22"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[20px] leading-[28px] xl:text-[24px] xl:leading-[32px] text-[#E9FFED]">
+                  4. Ej mierīgā sarunas tempā
+                </h3>
+                <p class="mt-2 text-[16px] leading-[24px] text-[#E9FFED]/82">
+                  Izvēlies tādu ātrumu, kurā vari brīvi runāt bez aizdusas un steigas. Kad pastaiga beidzas ar patīkamu
+                  vieglumu, nākamajā dienā gribas iziet vēlreiz.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="rhythm-2x flex justify-end">
+            <a href="#aplikacija" data-track="how_to_start_app_link"
+              class="inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] hover:text-[#E9FFED] bg-[#227E5A]/20 hover:bg-[#227E5A]/35 border border-[#18E762]/35 px-5 py-2 rounded-full transition-colors">
+              <span>Gribi līdzi klusu pavadoni kabatā?</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. BLOG SECTION ("Blogs", App-Style 3-Column Editorial Grid with Authentic Brand Photography, fits 100% in laptop viewport) -->
+      <section id="blogs" class="viewport-section section-pad surface-light app-surface-light text-[#0A261B]">
+        <div class="max-w-6xl mx-auto w-full">
+          <div class="rhythm-2x-bottom flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div class="max-w-2xl">
+              <h2
+                class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#0A261B]">
+                Blogs
+              </h2>
+              <p class="rhythm-x text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#227E5A]">
+                Stāsti un piezīmes par staigāšanu, klusumu, sarunu solī un brīvību doties kājām Latvijas pilsētās un
+                dabā.
+              </p>
+            </div>
+            <button id="toggle-blog-archive" type="button" data-track="blog_archive_toggle" aria-expanded="false"
+              class="trittt-app-pill self-start sm:self-end text-[16px] leading-[24px] text-[#0A261B] hover:text-[#227E5A] px-5 py-2.5 inline-flex items-center gap-2 whitespace-nowrap cursor-pointer shrink-0">
+              Vairāk rakstu
+            </button>
+          </div>
+
+          <div id="blog-posts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <!-- Post 1 (Featured, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/novelc-austinas-klusums.html" data-track="blog_post_open"
+              data-track-meta="novelc-austinas-klusums"
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-klusums.jpg"
+                alt="Anonīms gājējs no mugurpuses rīta miglainā Latvijas priežu mežā" loading="lazy" decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-11-14">2026. gada 14. novembris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>7 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Novelc austiņas: kā 20 minūtes klusumā izvēdina pilnu galvu
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Pēc astoņām stundām sapulcēs un čatos mēs izejam ārā un uzliekam ausīs vēl vienu podkāstu. Galvai
+                  bieži vajag klusumu.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Post 2 (Featured, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/zone-2-bez-fitnesa-dramas.html" data-track="blog_post_open"
+              data-track-meta="zone-2-bez-fitnesa-dramas"
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-zone2.jpg" alt="Ikdienas gājējs raitā rīta solī gar upes taku Latvijā"
+                loading="lazy" decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-11-02">2026. gada 2. novembris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>7 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Zone 2 bez sporta drāmas: kā mierīgs solis sakārto formu
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Lielie pirmdienas varoņdarbi bieži beidzas trešajā nedēļā. Raita pastaiga sarunas tempā neprasa ne
+                  abonementu, ne cīņu ar svariem.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Post 3 (Featured, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/saruna-soli-ejam-divata.html" data-track="blog_post_open"
+              data-track-meta="saruna-soli-ejam-divata"
+              class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-saruna-soli.jpg"
+                alt="Divi gājēji no mugurpuses sarunājoties iet gar Baltijas jūras krastu un kāpām" loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-10-19">2026. gada 19. oktobris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>7 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Saruna solī: kāpēc īstās sarunas vieglāk vedas, ejot blakus
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Pie kafijas galda sēžam aci pret aci, un starp mums guļ telefoni. Kad otram vienkārši pasaki „Ejam”,
+                  viss mainās.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Post 4 (Archive, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/taksis-vel-mekle-vaditaju.html" data-blog-archive-item data-track="blog_post_open"
+              data-track-meta="taksis-vel-mekle-vaditaju"
+              class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-pilseta.jpg"
+                alt="Gājējs no mugurpuses šķērso Rīgas tiltu garām vakara satiksmei" loading="lazy" decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-10-06">2026. gada 6. oktobris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>7 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Taksis vēl meklē vadītāju. Tu jau būtu pusceļā.
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Divi kilometri pilsētā bieži aizņem mazāk laika kājām nekā gaidīt braucienu un stāvēt pie luksofora.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Post 5 (Archive, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/novembris-un-slapjs-asfalts.html" data-blog-archive-item data-track="blog_post_open"
+              data-track-meta="novembris-un-slapjs-asfalts"
+              class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-novembris.jpg"
+                alt="Pastaigu zābaki soļo pa slapju rudens bruģi un lapām miglainā parkā" loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-09-24">2026. gada 24. septembris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>7 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Novembris, slapjš asfalts un rīta migla: kā neapstāties
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Tumšie vakari un slapjdraņķis ir brīdis, kad dīvāns runā visskaļāk. Sausi apavi pie durvīm un viens
+                  zināms aplis maina visu.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Post 6 (Archive, Full-Bleed Photo Card linking to dedicated article page) -->
+            <a href="./blogs/rita-solis-pirms-ekrana.html" data-blog-archive-item data-track="blog_post_open"
+              data-track-meta="rita-solis-pirms-ekrana"
+              class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
+              <img src="./assets/images/blog-rits.jpg"
+                alt="Anonīms gājējs no mugurpuses rīta miglā un saullēktā iet pa klusu Rīgas bruģa ielu" loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]" />
+              <div class="absolute inset-0 pointer-events-none"
+                style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.06) 0%, rgba(10, 38, 27, 0.34) 44%, rgba(10, 38, 27, 0.95) 100%);"
+                aria-hidden="true"></div>
+              <div class="relative z-10 p-5 sm:p-6">
+                <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
+                  <time datetime="2026-09-10">2026. gada 10. septembris</time>
+                  <span aria-hidden="true">·</span>
+                  <span>8 min lasījums</span>
+                </div>
+                <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
+                  Rīta solis pirms pirmā ekrāna: kā 15 minūtes ārā sakārto visu dienu
+                </h3>
+                <p class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85 line-clamp-2">
+                  Pirms atver darba pastu un svešas problēmas, izej ārā uz piecpadsmit minūtēm. Kā īss rīta aplis maina
+                  visu dienas ritmu.
+                </p>
+                <span
+                  class="rhythm-card-2x inline-flex items-center gap-2 text-[16px] leading-[24px] text-[#18E762] group-hover:text-[#E9FFED] transition-colors">
+                  <span>Lasīt rakstu</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Official Responsive Riga Skyline PNG (below Blogs, above App) -->
+      <div class="relative w-full bg-[#E9FFED] overflow-hidden leading-none pointer-events-none select-none z-[5]"
+        aria-hidden="true">
+        <picture class="block w-full">
+          <source media="(min-width: 1024px)"
+            srcset="./assets/images/responsive/desktop/Trittt_Hero_City_desktop.png" />
+          <source media="(min-width: 640px)" srcset="./assets/images/responsive/tablet/Trittt_Hero_City_tablet.png" />
+          <img src="./assets/images/responsive/mobile/Trittt_Hero_City_mobile.png" alt="" loading="lazy"
+            decoding="async" class="w-full h-auto block -mb-px" />
+        </picture>
+      </div>
+
+      <!-- 6. APP DESCRIPTION & FRAMELESS TRANSPARENT DUAL-PHONE MOCKUP ("Aplikācija") -->
+      <section id="aplikacija" class="viewport-section section-pad overflow-x-clip bg-[#0A261B] text-[#E9FFED]">
+        <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left column -->
+          <div class="lg:col-span-6">
+            <h2
+              class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#E9FFED] [text-wrap:balance]">
+              Lietotne, kas netraucē tavu pastaigu
+            </h2>
+
+            <p class="rhythm-x text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]/85 max-w-xl">
+              Trittt saskaita dienas soļus, glabā tavu pastaigu ritmu un ļauj saglabāt ceļa mirkļus. Telefons paliek
+              kabatā, un tu vari vienkārši iet.
+            </p>
+
+            <ul class="rhythm-2x space-y-3">
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 rounded-full border-2 border-[#18E762] text-[#18E762] flex items-center justify-center shrink-0 mt-0.5"
+                  aria-hidden="true">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                <span class="text-[16px] leading-[24px] text-[#E9FFED]">
+                  Tīra un mierīga vide bez reklāmām, uznirstošiem paziņojumiem un lieka trokšņa.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 rounded-full border-2 border-[#18E762] text-[#18E762] flex items-center justify-center shrink-0 mt-0.5"
+                  aria-hidden="true">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                <span class="text-[16px] leading-[24px] text-[#E9FFED]">
+                  Skaita soļus tavā kabatā bez GPS izsekošanas un liekas baterijas tērēšanas.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 rounded-full border-2 border-[#18E762] text-[#18E762] flex items-center justify-center shrink-0 mt-0.5"
+                  aria-hidden="true">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                <span class="text-[16px] leading-[24px] text-[#E9FFED]">
+                  Izveido pastaigas foto kartīti ar īsto ceļa kadru un dienas soļu skaitu.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span
+                  class="w-6 h-6 rounded-full border-2 border-[#18E762] text-[#18E762] flex items-center justify-center shrink-0 mt-0.5"
+                  aria-hidden="true">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+                <span class="text-[16px] leading-[24px] text-[#E9FFED]">
+                  Vēsture, svars un apkārtmēri glabājas tikai tavā telefonā bez konta un reģistrācijas.
+                </span>
+              </li>
+            </ul>
+
+            <p class="rhythm-2x text-[14px] leading-[20px] text-[#E9FFED]/70">
+              Bezmaksas · Android 8.0+ · Bez konta un reklāmām
+            </p>
+          </div>
+
+          <!-- Right column: Frameless Transparent 3D Isometric App Mockup (rotated clockwise, scaled safely for mobile, tablet & desktop) -->
+          <div class="lg:col-span-6 flex items-center justify-center py-10 sm:py-12 lg:py-0 min-w-0">
+            <div class="relative flex items-center justify-center w-full">
+              <div class="absolute inset-4 rounded-full pointer-events-none"
+                style="background: radial-gradient(circle, rgba(30, 201, 96, 0.24) 0%, rgba(10, 38, 27, 0) 70%);"
+                aria-hidden="true"></div>
+              <button type="button" data-open-screen="steps" aria-label="Palielināt Trittt lietotnes sākuma ekrānu"
+                class="relative block w-full max-w-[230px] sm:max-w-[350px] lg:max-w-[520px] xl:max-w-[560px] cursor-pointer">
+                <img src="./assets/images/mockup-app-main.png"
+                  alt="Trittt Android lietotnes 3D viedtālruņa attēls ar 7 036 soļiem, kivi simbolu un distances, laika un mērķa gredzeniem"
+                  loading="lazy" decoding="async"
+                  class="laptop-compact-hero-phone w-full max-h-[230px] sm:max-h-[350px] lg:max-h-[520px] xl:max-h-[560px] h-auto object-contain mx-auto block trittt-hero-phone-tilt" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. APP SCREENSHOTS SHOWCASE & DOWNLOAD (4 REAL Transparent Phone Mockups, fits 100% in laptop viewport) -->
+      <section id="ieskats" aria-label="Lietotnes ekrāni un lejupielāde"
+        class="viewport-section section-pad overflow-x-clip bg-[#0A261B] text-[#E9FFED]">
+        <div class="max-w-6xl mx-auto w-full">
+          <div class="rhythm-2x-bottom text-center max-w-2xl mx-auto">
+            <h2
+              class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#E9FFED]">
+              Ieskats lietotnē
+            </h2>
+            <p class="rhythm-x text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]/80">
+              Četri pārskatāmi ekrāni tavam šodienas solim, pastaigu ritmam, foto atmiņām un mērījumiem.
+            </p>
+          </div>
+
+          <!-- 4 Real Transparent-Background Phone Mockups (ZERO boxes/frames!) -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7 items-start">
+            <!-- Screen 1: Real Steps Screen -->
+            <figure class="min-w-0 flex flex-col items-center text-center">
+              <button type="button" data-open-screen="steps" data-track="app_screen_zoom" data-track-meta="steps"
+                aria-label="Apskatīt pilnā izmērā: Šodienas solis un logrīks" class="group block max-w-full cursor-pointer">
+                <img src="./assets/images/mockup-screen-steps.png"
+                  alt="Trittt lietotnes sākuma ekrāns ar 7 036 soļiem, kivi simbolu un distances, laika un mērķa gredzeniem"
+                  loading="lazy" decoding="async"
+                  class="laptop-compact-phone max-w-full w-auto max-h-[250px] sm:max-h-[340px] lg:max-h-[330px] xl:max-h-[390px] h-auto mx-auto block trittt-float-phone" />
+              </button>
+              <figcaption class="mt-4">
+                <div class="text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]">
+                  Šodienas solis
+                </div>
+                <p
+                  class="rhythm-card-x text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/75 max-w-[230px] mx-auto">
+                  Redzi šodienas soļus, dienas mērķi un mierīgu kopskatu vienā skatienā.
+                </p>
+              </figcaption>
+            </figure>
+
+            <!-- Screen 2: Real Calendar / History Screen -->
+            <figure class="min-w-0 flex flex-col items-center text-center">
+              <button type="button" data-open-screen="calendar" data-track="app_screen_zoom" data-track-meta="calendar"
+                aria-label="Apskatīt pilnā izmērā: Kalendārs un vēsture" class="group block max-w-full cursor-pointer">
+                <img src="./assets/images/mockup-screen-calendar.png"
+                  alt="Trittt lietotnes kalendāra ekrāns ar mēneša soļu gredzeniem un foto stāsta pogu" loading="lazy"
+                  decoding="async"
+                  class="laptop-compact-phone max-w-full w-auto max-h-[250px] sm:max-h-[340px] lg:max-h-[330px] xl:max-h-[390px] h-auto mx-auto block trittt-float-phone" />
+              </button>
+              <figcaption class="mt-4">
+                <div class="text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]">
+                  Ceļš kalendārā
+                </div>
+                <p
+                  class="rhythm-card-x text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/75 max-w-[230px] mx-auto">
+                  Seko savam pastaigu ritmam pa dienām, nedēļām un mēnešiem.
+                </p>
+              </figcaption>
+            </figure>
+
+            <!-- Screen 3: Real Photo Story Creator Screen -->
+            <figure class="min-w-0 flex flex-col items-center text-center">
+              <button type="button" data-open-screen="story" data-track="app_screen_zoom" data-track-meta="story"
+                aria-label="Apskatīt pilnā izmērā: Pastaigas foto stāsts" class="group block max-w-full cursor-pointer">
+                <img src="./assets/images/mockup-screen-story.png"
+                  alt="Trittt lietotnes foto stāsta ekrāns ar īstu vakara pastaigas fotogrāfiju, 5,29 km un 7 036 soļiem"
+                  loading="lazy" decoding="async"
+                  class="laptop-compact-phone max-w-full w-auto max-h-[250px] sm:max-h-[340px] lg:max-h-[330px] xl:max-h-[390px] h-auto mx-auto block trittt-float-phone" />
+              </button>
+              <figcaption class="mt-4">
+                <div class="text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]">
+                  Foto stāsts
+                </div>
+                <p
+                  class="rhythm-card-x text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/75 max-w-[230px] mx-auto">
+                  Saglabā pastaigas kadru ar dienas soļiem un dalies, kad vēlies.
+                </p>
+              </figcaption>
+            </figure>
+
+            <!-- Screen 4: Real Profile & Body Trend Screen -->
+            <figure class="min-w-0 flex flex-col items-center text-center">
+              <button type="button" data-open-screen="profile" data-track="app_screen_zoom" data-track-meta="profile"
+                aria-label="Apskatīt pilnā izmērā: Profils un formas virziens" class="group block max-w-full cursor-pointer">
+                <img src="./assets/images/mockup-screen-profile.png"
+                  alt="Trittt lietotnes profila ekrāns ar kopējiem soļiem, kilometriem, tauku procentu un svaru"
+                  loading="lazy" decoding="async"
+                  class="laptop-compact-phone max-w-full w-auto max-h-[250px] sm:max-h-[340px] lg:max-h-[330px] xl:max-h-[390px] h-auto mx-auto block trittt-float-phone" />
+              </button>
+              <figcaption class="mt-4">
+                <div class="text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#E9FFED]">
+                  Formas virziens
+                </div>
+                <p
+                  class="rhythm-card-x text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/75 max-w-[230px] mx-auto">
+                  Piefiksē svaru un apkārtmērus, lai laika gaitā redzētu savas pārmaiņas.
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Centered Download CTA (Single Primary App CTA) -->
+          <div id="showcase-cta" class="rhythm-2x text-center">
+            <button type="button" data-open-apk data-track="apk_modal_open" data-track-meta="showcase"
+              class="bg-[#18E762] hover:bg-[#E9FFED] hover:-translate-y-0.5 text-[#0A261B] px-9 py-3.5 rounded-full text-[20px] leading-[28px] transition-all whitespace-nowrap inline-flex items-center justify-center gap-2.5 trittt-cta-glow cursor-pointer">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Lejupielādēt APK</span>
+            </button>
+            <p
+              class="mt-2.5 text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/80 tabular-nums">
+              0 € · Android 8.0+ · v1.0 · ~20 MB · Bez konta un reklāmām
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. ABOUT TRITTT ("Par Trittt", Wide Full-Bleed Photo Card matching Benefit & Blog Card Style) -->
+      <section id="par-mums" class="viewport-section section-pad surface-light app-surface-light text-[#0A261B]">
+        <div class="max-w-6xl mx-auto w-full">
+          <article
+            class="group relative rounded-[28px] overflow-hidden bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] min-h-[480px] sm:min-h-[460px] lg:min-h-[480px] flex items-end lg:items-center">
+            <img src="./assets/images/about-wide.jpg" data-parallax-img
+              alt="Anonīms gājējs no mugurpuses pa kreisi dodas pa miglainu Latvijas priežu meža taku" loading="lazy"
+              decoding="async"
+              class="trittt-parallax-img absolute inset-0 w-full h-full object-cover object-[22%_center] lg:object-center" />
+
+            <!-- Mobile/Tablet bottom dark pine gradient -->
+            <div class="absolute inset-0 lg:hidden pointer-events-none"
+              style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.08) 0%, rgba(10, 38, 27, 0.42) 38%, rgba(10, 38, 27, 0.94) 100%);"
+              aria-hidden="true"></div>
+
+            <!-- Desktop right-side dark pine gradient (walker clear on left, text crisp on right) -->
+            <div class="hidden lg:block absolute inset-0 pointer-events-none"
+              style="background: linear-gradient(90deg, rgba(10, 38, 27, 0.04) 0%, rgba(10, 38, 27, 0.22) 34%, rgba(10, 38, 27, 0.86) 60%, rgba(10, 38, 27, 0.96) 100%);"
+              aria-hidden="true"></div>
+
+            <!-- Text Block on the Right -->
+            <div
+              class="relative z-10 w-full lg:ml-auto lg:w-[54%] xl:w-[50%] p-6 sm:p-8 lg:p-12 pt-44 sm:pt-48 lg:pt-12">
+              <h2
+                class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#E9FFED]">
+                Par Trittt
+              </h2>
+
+              <div
+                class="rhythm-x space-y-4 text-[16px] leading-[26px] sm:text-[18px] sm:leading-[28px] text-[#E9FFED]/90">
+                <p>
+                  Fitnesa lietotnes bieži pārvērš parastu pastaigu par skaļām sacensībām ar punktiem, līderu sarakstiem
+                  un uzbāzīgiem atgādinājumiem. Trittt iet citu ceļu. Mēs novācām lieko troksni, lai katrs solis atkal
+                  būtu vienkārša un patīkama dienas daļa.
+                </p>
+                <p>
+                  Mūsu princips ir skaidrs: ikdienas kustība bez drāmas un spiediena. Trittt nerāda reklāmas, nevāc
+                  tavus datus un nepārdod tavu uzmanību. Tā ir Latvijā radīta lietotne cilvēkiem, kuri vēlas
+                  izkustēties savā ritmā.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. FAQ SECTION ("BUJ", App-Style Tactile Accordion Cards, fits 100% in laptop viewport) -->
+      <section id="buj" class="viewport-section section-pad surface-light app-surface-light text-[#0A261B]">
+        <div class="max-w-3xl mx-auto w-full">
+          <div class="rhythm-2x-bottom">
+            <h2
+              class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#0A261B]">
+              BUJ
+            </h2>
+            <p class="rhythm-x text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#227E5A]">
+              Atbildes par ikdienas staigāšanas ritmu, mierīgu sarunas tempu (Zone 2) un kluso Trittt pavadoni tavā
+              tālrunī.
+            </p>
+          </div>
+
+          <div class="space-y-2.5 sm:space-y-3">
+            <details open class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-1"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Vai parasta staigāšana tiešām dod rezultātu bez sporta zāles?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Jā, jo galvenais ir regularitāte, nevis viens smags treniņš mēnesī. Raita pastaiga sarunas tempā (tā
+                sauktajā Zone 2 ritmā) neprasa atjaunošanās dienas un saudzē ceļgalus, tāpēc to vari atkārtot katru
+                dienu. Trīs īsi posmi dienā gada laikā sakrāj simtiem kilometru un pakāpeniski sakārto gan pašsajūtu,
+                gan formu.
+              </div>
+            </details>
+
+            <details class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-2"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Kāpēc Trittt iesaka iet bez austiņām?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Pēc astoņām stundām sapulcēs, sarakstēs un ziņu lentēs galva jau ir pārpildīta ar svešām balsīm. Ja
+                pastaigā uzliekam vēl vienu podkāstu, prāts turpina strādāt tajā pašā režīmā. Pamēģini vismaz pirmās
+                desmit minūtes iet klusumā. Tā ir vienkārša un tūlītēja atelpa galvai visas dienas garumā.
+              </div>
+            </details>
+
+            <details class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-3"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Cik daudz dienā jānoiet? Vai obligāti vajag 10 000 soļu?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Nav nekāda obligāta skaitļa, un nav jau līdz Aglonai jāiet. Ja vakar nogāji 4 000 soļu un šodien 5 000,
+                tu jau esi uzvarējis. Sāc ar diviem kilometriem kājām takša vai nomas skūtera vietā vai pasauc kādu
+                līdzi vakara lokam ar vienu vārdu: „Ejam!”
+              </div>
+            </details>
+
+            <details class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-4"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Kā uzstādīt Trittt lietotni (APK), un vai tā ir droša?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Lejupielādē Trittt_V1.0.apk un atver to tālruņa paziņojumos vai failu pārvaldniekā. Ja Android prasa
+                atļauju instalēt lietotni no pārlūka, apstiprini to vienreiz iestatījumos. Lietotne prasa tikai piekļuvi
+                tālruņa soļu sensoram (ACTIVITY_RECOGNITION), un tai vispār nav piekļuves internetam.
+              </div>
+            </details>
+
+            <details class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-5"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Vai Trittt darbojas bez interneta un neizlādē akumulatoru?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Jā, lietotne darbojas pilnībā bezsaistē: mežā, pie jūras vai ceļā bez Wi-Fi un mobilajiem datiem.
+                Trittt izmanto tikai tālrunī iebūvēto soļu sensoru, nevis fona GPS izsekošanu, tāpēc akumulatora
+                patēriņš ikdienā ir pavisam niecīgs.
+              </div>
+            </details>
+
+            <details class="group trittt-app-card overflow-hidden">
+              <summary data-track="faq_toggle" data-track-meta="faq-6"
+                class="w-full px-5 sm:px-6 py-3.5 sm:py-4 text-left flex items-center justify-between gap-4 text-[16px] leading-[24px] sm:text-[20px] sm:leading-[28px] text-[#0A261B] cursor-pointer">
+                <span>Vai jāveido konts, un kur paliek mani dati?</span>
+                <span
+                  class="w-8 h-8 rounded-full trittt-ring-badge group-open:bg-[#1EC960] group-open:text-[#0A261B] text-[#0A261B] flex items-center justify-center shrink-0 transition-colors"
+                  aria-hidden="true">
+                  <svg class="w-4 h-4 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
+                Konts nav vajadzīgs: mēs neprasām ne vārdu, ne e-pastu. Visa tava soļu vēsture, foto kartītes un
+                mērījumi paliek tikai tava tālruņa atmiņā. Nav reklāmu, nav mākoņa serveru un nav izsekotāju.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. CONTACT SECTION ("Kontakti", Wide Full-Bleed Photo Card matching Par Trittt, nestled into Dark Forest Silhouette & Footer) -->
+      <section id="kontakti"
+        class="viewport-section section-pad-top-wide relative overflow-hidden surface-light app-surface-light text-[#0A261B] lg:!justify-between">
+        <div class="relative z-10 max-w-6xl mx-auto w-full px-5 sm:px-8 lg:px-12">
+          <div
+            class="group relative rounded-[28px] overflow-hidden bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] min-h-[540px] lg:min-h-[520px] flex items-end lg:items-center">
+            <img src="./assets/images/contact-wide.jpg" data-parallax-img
+              alt="Divi draugi no mugurpuses pa labi soļo pa koka kāpu laipu cauri priedēm pretī Baltijas jūrai"
+              loading="lazy" decoding="async"
+              class="trittt-parallax-img absolute inset-0 w-full h-full object-cover object-[76%_center] lg:object-center" />
+
+            <!-- Mobile/Tablet bottom dark pine gradient -->
+            <div class="absolute inset-0 lg:hidden pointer-events-none"
+              style="background: linear-gradient(180deg, rgba(10, 38, 27, 0.08) 0%, rgba(10, 38, 27, 0.48) 28%, rgba(10, 38, 27, 0.94) 54%, rgba(10, 38, 27, 0.98) 100%);"
+              aria-hidden="true"></div>
+
+            <!-- Desktop left-side dark pine gradient (form crisp on left, walkers clear on right) -->
+            <div class="hidden lg:block absolute inset-0 pointer-events-none"
+              style="background: linear-gradient(90deg, rgba(10, 38, 27, 0.97) 0%, rgba(10, 38, 27, 0.90) 46%, rgba(10, 38, 27, 0.24) 68%, rgba(10, 38, 27, 0.04) 100%);"
+              aria-hidden="true"></div>
+
+            <!-- Contact Form Block on the Left -->
+            <div
+              class="relative z-10 w-full lg:w-[56%] xl:w-[52%] p-6 sm:p-8 lg:p-10 pt-44 sm:pt-48 lg:pt-10 text-[#E9FFED]">
+              <h2
+                class="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] xl:text-[48px] xl:leading-[56px] text-[#E9FFED]">
+                Kontakti
+              </h2>
+              <p
+                class="rhythm-x text-[16px] leading-[24px] sm:text-[18px] sm:leading-[26px] text-[#E9FFED]/85 max-w-lg">
+                Gribi padalīties ar savu pastaigu taku, ideju vai uzdot jautājumu par lietotni? Uzraksti mums tepat.
+              </p>
+
+              <!-- Success Card -->
+              <div id="contact-success"
+                class="hidden rhythm-2x rounded-[22px] bg-[#0A261B]/80 border border-[#1EC960]/40 p-6 backdrop-blur-xs">
+                <div class="flex items-start gap-4">
+                  <span
+                    class="w-10 h-10 rounded-full bg-[#18E762] text-[#0A261B] flex items-center justify-center shrink-0"
+                    aria-hidden="true">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-[22px] leading-[30px] text-[#E9FFED]">
+                      Ziņa ir ceļā
+                    </h3>
+                    <p id="contact-success-text" class="rhythm-card-x text-[16px] leading-[24px] text-[#E9FFED]/85"></p>
+                  </div>
+                </div>
+                <button id="contact-reset-btn" type="button"
+                  class="rhythm-card-2x border border-[#E9FFED]/35 hover:border-[#18E762] text-[#E9FFED] hover:text-[#18E762] rounded-full px-5 py-2 text-[15px] leading-[22px] transition-colors cursor-pointer">
+                  Uzrakstīt vēl vienu ziņu
+                </button>
+              </div>
+
+              <!-- Contact Form wired to waltwalter.design@gmail.com via FormSubmit AJAX + mailto fallback -->
+              <form id="contact-form" action="https://formsubmit.co/waltwalter.design@gmail.com" method="POST"
+                novalidate class="rhythm-2x space-y-3.5">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="contact-name"
+                      class="block text-[12px] leading-[16px] text-[#E9FFED]/75 mb-1.5 tracking-wide">
+                      VĀRDS
+                    </label>
+                    <input id="contact-name" name="name" type="text" autocomplete="name" required
+                      placeholder="Kā tevi saukt?" aria-invalid="false"
+                      class="w-full rounded-[16px] bg-[#0A261B]/70 border border-[#E9FFED]/22 focus:border-[#18E762] focus:bg-[#0A261B]/90 px-4 py-2.5 text-[16px] leading-[24px] text-[#E9FFED] placeholder:text-[#E9FFED]/45 outline-none transition-colors" />
+                    <p id="error-name" role="alert"
+                      class="hidden mt-1.5 text-[12px] leading-[16px] text-[#18E762] border-l-2 border-[#18E762] pl-2">
+                    </p>
+                  </div>
+
+                  <div>
+                    <label for="contact-email"
+                      class="block text-[12px] leading-[16px] text-[#E9FFED]/75 mb-1.5 tracking-wide">
+                      E-PASTS
+                    </label>
+                    <input id="contact-email" name="email" type="email" autocomplete="email" required
+                      placeholder="vards@piemers.lv" aria-invalid="false"
+                      class="w-full rounded-[16px] bg-[#0A261B]/70 border border-[#E9FFED]/22 focus:border-[#18E762] focus:bg-[#0A261B]/90 px-4 py-2.5 text-[16px] leading-[24px] text-[#E9FFED] placeholder:text-[#E9FFED]/45 outline-none transition-colors" />
+                    <p id="error-email" role="alert"
+                      class="hidden mt-1.5 text-[12px] leading-[16px] text-[#18E762] border-l-2 border-[#18E762] pl-2">
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-message"
+                    class="block text-[12px] leading-[16px] text-[#E9FFED]/75 mb-1.5 tracking-wide">
+                    ZIŅOJUMS
+                  </label>
+                  <textarea id="contact-message" name="message" rows="3" required
+                    placeholder="Pastāsti par savu taku, ideju kopīgam soļojumam vai jautājumu..." aria-invalid="false"
+                    class="w-full rounded-[16px] bg-[#0A261B]/70 border border-[#E9FFED]/22 focus:border-[#18E762] focus:bg-[#0A261B]/90 px-4 py-2.5 text-[16px] leading-[24px] text-[#E9FFED] placeholder:text-[#E9FFED]/45 outline-none transition-colors resize-y"></textarea>
+                  <p id="error-message" role="alert"
+                    class="hidden mt-1.5 text-[12px] leading-[16px] text-[#18E762] border-l-2 border-[#18E762] pl-2">
+                  </p>
+                </div>
+
+                <p id="contact-error" role="alert"
+                  class="hidden rounded-[14px] bg-[#0A261B]/85 border border-[#18E762]/50 px-4 py-2.5 text-[13px] leading-[20px] text-[#E9FFED]">
+                  Šobrīd neizdevās nosūtīt. Vari mēģināt vēlreiz vai
+                  <a id="contact-mailto-fallback" href="mailto:waltwalter.design@gmail.com"
+                    class="text-[#18E762] underline underline-offset-4">atvērt savu e-pasta programmu</a>.
+                </p>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+                  <button id="contact-submit-btn" type="submit"
+                    class="bg-[#18E762] hover:bg-[#E9FFED] text-[#0A261B] px-8 py-3 rounded-full text-[16px] leading-[24px] sm:text-[18px] sm:leading-[26px] transition-colors whitespace-nowrap cursor-pointer trittt-cta-glow disabled:opacity-60 disabled:cursor-wait">
+                    Nosūtīt ziņu
+                  </button>
+                  <p class="text-[12px] leading-[16px] text-[#E9FFED]/70 max-w-[230px]">
+                    Tavs e-pasts tikai atbildei. Nekādu jaunumu vēstuļu.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <!-- Official Responsive Dark Forest Silhouette PNG cradling Contact section seamlessly into Footer -->
+        <div
+          class="relative w-full -mt-10 sm:-mt-16 lg:-mt-24 xl:-mt-32 leading-none pointer-events-none select-none z-[5]"
+          aria-hidden="true">
+          <picture class="block w-full">
+            <source media="(min-width: 1024px)"
+              srcset="./assets/images/responsive/desktop/Trittt_Hero_Forest_DarkOnly_desktop.png" />
+            <source media="(min-width: 640px)"
+              srcset="./assets/images/responsive/tablet/Trittt_Hero_Forest_DarkOnly_tablet.png" />
+            <img src="./assets/images/responsive/mobile/Trittt_Hero_Forest_DarkOnly_mobile.png" alt="" loading="lazy"
+              decoding="async" class="w-full h-auto block -mb-px" />
+          </picture>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. FOOTER (Clean 4-Column Editorial Footer: 1-col mobile, 2x2 tablet, 4-col desktop) -->
+    <footer id="site-footer" class="bg-[#0A261B] text-[#E9FFED] overflow-x-clip pb-20 md:pb-0">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
+        <!-- Main Footer Grid -->
+        <div class="pt-12 sm:pt-16 pb-10 sm:pb-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Column 1: Brand Identity -->
+          <div class="lg:col-span-4">
+            <a href="#top" aria-label="Trittt, Ejam." class="inline-block group">
+              <img src="./assets/logo/Full_logo_white_left.svg" alt="Trittt, Ejam."
+                class="h-12 sm:h-14 w-auto block transition-transform duration-200 group-hover:scale-105" />
+            </a>
+            <p class="mt-4 text-[15px] leading-[24px] text-[#E9FFED]/75 max-w-xs">
+              Klusa telpa ikdienas pastaigai. Ej savā ritmā, bez sacensības, trokšņa un liekas steigas.
+            </p>
+          </div>
+
+          <!-- Column 2: Site Sections -->
+          <nav aria-label="Kājenes navigācija" class="lg:col-span-2">
+            <p class="text-[12px] leading-[16px] text-[#18E762] tracking-wider uppercase mb-4">
+              Sadaļas
+            </p>
+            <ul class="space-y-2.5 text-[15px] leading-[22px]">
+              <li><a href="#ka-sakt" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">Kā sākt</a></li>
+              <li><a href="#blogs" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">Blogs</a></li>
+              <li><a href="#aplikacija" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">Lietotne</a>
+              </li>
+              <li><a href="#par-mums" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">Par Trittt</a>
+              </li>
+              <li><a href="#buj" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">BUJ</a></li>
+              <li><a href="#kontakti" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">Kontakti</a></li>
+            </ul>
+          </nav>
+
+          <!-- Column 3: Featured Blog Reads -->
+          <div class="lg:col-span-3">
+            <p class="text-[12px] leading-[16px] text-[#18E762] tracking-wider uppercase mb-4">
+              Lasīšanai
+            </p>
+            <ul class="space-y-2.5 text-[15px] leading-[22px]">
+              <li>
+                <a href="./blogs/novelc-austinas-klusums.html"
+                  class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                  Novelc austiņas: 20 minūtes klusumā
+                </a>
+              </li>
+              <li>
+                <a href="./blogs/zone-2-bez-fitnesa-dramas.html"
+                  class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                  Zone 2 bez sporta drāmas
+                </a>
+              </li>
+              <li>
+                <a href="./blogs/saruna-soli-ejam-divata.html"
+                  class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                  Saruna solī: ejam divatā
+                </a>
+              </li>
+              <li>
+                <a href="./blogs/rita-solis-pirms-ekrana.html"
+                  class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                  Rīta solis pirms pirmā ekrāna
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Pocket Companion -->
+          <div class="lg:col-span-3">
+            <p class="text-[12px] leading-[16px] text-[#18E762] tracking-wider uppercase mb-4">
+              Pavadonis kabatā
+            </p>
+            <p class="text-[15px] leading-[24px] text-[#E9FFED]/75">
+              Ieliec telefonu kabatā un ļauj Trittt klusi pavadīt tavu ikdienas soli.
+            </p>
+            <button type="button" data-open-apk data-track="apk_modal_open" data-track-meta="footer"
+              class="mt-5 inline-flex items-center gap-2 rounded-full border border-[#18E762]/65 hover:bg-[#18E762] text-[#18E762] hover:text-[#0A261B] px-5 py-2.5 text-[15px] leading-[22px] transition-colors whitespace-nowrap cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Lejupielādēt lietotni</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div
+          class="border-t border-[#E9FFED]/12 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px] leading-[20px] text-[#E9FFED]/65">
+          <p>© 2026 Trittt · Latvija</p>
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <span>Tavi soļi paliek tikai pie tevis.</span>
+            <a href="#top"
+              class="inline-flex items-center gap-1 text-[#E9FFED]/85 hover:text-[#18E762] transition-colors whitespace-nowrap">
+              <span>Uz augšu</span>
+              <span aria-hidden="true">↑</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MOBILE STICKY BOTTOM BAR (App Floating Pill Dock Inspiration) -->
+    <div id="mobile-sticky-bar" aria-label="Ātrā APK lejupielāde"
+      class="hidden md:hidden fixed bottom-3 left-4 right-4 z-40 rounded-full bg-[#0A261B]/95 backdrop-blur-md border border-[#227E5A]/80 px-4 py-2.5 shadow-[0_14px_30px_rgba(0,0,0,0.45)]">
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <img src="./assets/logo/Logomark.svg" alt="" class="w-6 h-6 shrink-0" aria-hidden="true" />
+          <span class="text-[16px] leading-[24px] text-[#E9FFED] truncate">
+            Trittt · Kluss pavadonis · 0 €
+          </span>
+        </div>
+        <button type="button" data-open-apk data-track="apk_modal_open" data-track-meta="sticky_mobile"
+          class="bg-[#18E762] hover:bg-[#E9FFED] text-[#0A261B] px-5 py-1.5 rounded-full text-[16px] leading-[24px] shrink-0 cursor-pointer">
+          APK
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL 1: APK DOWNLOAD MODAL (App Tactile Sheet) -->
+    <div id="apk-modal"
+      class="hidden surface-light fixed inset-0 z-50 flex items-center justify-center bg-[#0A261B]/85 backdrop-blur-xs p-4 overflow-y-auto"
+      role="dialog" aria-modal="true" aria-labelledby="apk-modal-title">
+      <div
+        class="relative w-full max-w-md my-auto trittt-modal-sheet p-6 sm:p-7 text-[#0A261B] max-h-[92vh] overflow-y-auto">
+        <button id="apk-modal-close" type="button" aria-label="Aizvērt APK lejupielādes logu"
+          class="absolute top-4 right-4 w-10 h-10 rounded-full trittt-app-pill flex items-center justify-center text-[#0A261B] hover:text-[#227E5A] cursor-pointer">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+
+        <div class="mb-5 pr-10">
+          <img src="./assets/logo/Secondary_logo_black_left.svg" alt="Trittt" class="h-10 w-auto block mb-3" />
+          <h3 id="apk-modal-title" class="text-[24px] leading-[32px] text-[#0A261B]">
+            Paņem Trittt līdzi pastaigā
+          </h3>
+          <p class="mt-1 text-[12px] leading-[16px] text-[#227E5A] tabular-nums">
+            Android 8.0+ · v1.0 · ~20 MB · 0 € · Bez reklāmām
+          </p>
+        </div>
+
+        <!-- Idle state -->
+        <div id="apk-state-idle" class="space-y-3.5">
+          <div class="trittt-app-card p-4 space-y-2">
+            <div class="text-[16px] leading-[24px] text-[#0A261B]">
+              Kluss rīks, kas ciena tavu privātumu
+            </div>
+            <p class="text-[12px] leading-[16px] text-[#0A261B]">
+              Prasa tikai 1 atļauju: ACTIVITY_RECOGNITION (tālruņa soļu sensors).
+            </p>
+            <p class="text-[12px] leading-[16px] text-[#227E5A]">
+              Neprasa: internetu, GPS atrašanās vietu, kontaktus, Google kontu.
+            </p>
+          </div>
+
+          <ol class="trittt-app-card space-y-2 text-[16px] leading-[24px] text-[#0A261B] list-decimal list-inside p-4">
+            <li>Lejupielādē Trittt_V1.0.apk savā Android tālrunī.</li>
+            <li>Atver failu un drošības iestatījumos vienreiz atļauj instalēšanu no pārlūka.</li>
+            <li>Piešķir soļu sensora atļauju, ieliec tālruni kabatā un izej ārā.</li>
+          </ol>
+
+          <details class="group trittt-app-card px-4 py-3">
+            <summary data-track="apk_trust_details"
+              class="flex items-center justify-between gap-2 text-[16px] leading-[24px] text-[#227E5A] hover:text-[#0A261B] cursor-pointer">
+              <span>Kāpēc tiešais APK ārpus Google Play?</span>
+              <svg class="w-4 h-4 shrink-0 text-[#1EC960] transition-transform duration-200 group-open:rotate-180"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </summary>
+            <p class="mt-2.5 text-[12px] leading-[16px] text-[#0A261B]">
+              Tiešais APK ļauj piedāvāt Trittt bez starpniekiem, bez obligāta Google konta un bez veikala telemetrijas.
+              Lietotne neprasa piekļuvi internetam, un visi tavi soļi paliek tikai tavā tālrunī.
+            </p>
+          </details>
+
+          <a id="apk-start-btn" href="./assets/downloads/Trittt_V1.0.apk" download="Trittt_V1.0.apk"
+            data-track="apk_download_start" data-track-meta="v1.0"
+            class="w-full bg-[#18E762] hover:bg-[#0A261B] hover:text-[#E9FFED] text-[#0A261B] py-3.5 px-6 rounded-full text-[20px] leading-[28px] transition-colors flex items-center justify-center gap-2.5 whitespace-nowrap cursor-pointer trittt-cta-glow">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" x2="12" y1="15" y2="3"></line>
+            </svg>
+            <span>Lejupielādēt Trittt_V1.0.apk</span>
+          </a>
+        </div>
+
+        <!-- Downloading state -->
+        <div id="apk-state-downloading" class="hidden space-y-4 py-4">
+          <div class="flex items-center justify-between text-[16px] leading-[24px]">
+            <span class="text-[#227E5A]">Sāk lejupielādēt Trittt_V1.0.apk…</span>
+            <span id="apk-progress-label" class="text-[#0A261B] tabular-nums">0%</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-[#227E5A]/20 overflow-hidden">
+            <div id="apk-progress-bar" class="h-full bg-[#18E762] rounded-full transition-all duration-150"
+              style="width: 0%"></div>
+          </div>
+          <p class="text-[12px] leading-[16px] text-[#227E5A]">
+            0 € · ~20 MB · Bez reklāmām · Bez konta · Tikai ACTIVITY_RECOGNITION.
+          </p>
+        </div>
+
+        <!-- Complete state -->
+        <div id="apk-state-complete" class="hidden space-y-4 py-2">
+          <div class="flex items-start gap-3 trittt-app-card p-4">
+            <span
+              class="w-8 h-8 rounded-full trittt-ring-badge bg-[#1EC960] text-[#0A261B] flex items-center justify-center shrink-0"
+              aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"></path>
+              </svg>
+            </span>
+            <div class="text-[16px] leading-[24px]">
+              <p class="text-[#0A261B]">Lejupielāde sākta</p>
+              <p class="text-[12px] leading-[16px] text-[#227E5A] mt-1">
+                Atver Trittt_V1.0.apk savā telefonā, piešķir soļu sensora atļauju un liec to kabatā. Pārējo izdarīs
+                kājas.
+              </p>
+              <a href="./assets/downloads/Trittt_V1.0.apk" download="Trittt_V1.0.apk"
+                class="inline-block mt-2 text-[12px] leading-[16px] text-[#0A261B] hover:text-[#227E5A] underline underline-offset-4">
+                Lejupielāde nesākās? Spied šeit atkārtoti
+              </a>
+            </div>
+          </div>
+          <button id="apk-done-close" type="button"
+            class="w-full bg-[#18E762] hover:bg-[#0A261B] hover:text-[#E9FFED] text-[#0A261B] py-3 px-6 rounded-full text-[20px] leading-[28px] transition-colors cursor-pointer trittt-cta-glow">
+            Aizvērt
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 4: APP SCREEN LIGHTBOX (Frameless Transparent Phone Preview) -->
+    <div id="screen-lightbox-modal"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-[#0A261B]/90 backdrop-blur-md p-4"
+      role="dialog" aria-modal="true" aria-labelledby="screen-lightbox-title">
+      <div class="relative flex flex-col items-center max-w-md w-full">
+        <button id="screen-lightbox-close" type="button" aria-label="Aizvērt ekrāna priekšskatījumu"
+          class="absolute -top-2 right-0 w-10 h-10 rounded-full bg-[#0A261B] border border-[#227E5A] text-[#E9FFED] hover:border-[#18E762] hover:text-[#18E762] flex items-center justify-center cursor-pointer">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+
+        <img id="screen-lightbox-img" src="./assets/images/mockup-screen-steps.png" alt="Trittt lietotnes ekrāns"
+          class="max-h-[76svh] w-auto block trittt-float-phone" />
+
+        <div class="mt-4 text-center">
+          <h3 id="screen-lightbox-title" class="text-[20px] leading-[28px] text-[#E9FFED]"></h3>
+          <p id="screen-lightbox-desc" class="mt-1 text-[16px] leading-[24px] text-[#E9FFED]/80"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST BANNER (App Floating Capsule) -->
+    <div id="toast-banner" role="status" aria-live="polite"
+      class="hidden surface-light fixed bottom-20 md:bottom-5 left-4 right-4 md:left-auto md:right-5 z-50 md:max-w-sm rounded-full bg-[#E9FFED] text-[#0A261B] border border-[#1EC960]/45 px-5 py-3 shadow-[0_18px_40px_-14px_rgba(10,38,27,0.55)] flex items-center gap-3">
+      <span
+        class="w-7 h-7 rounded-full trittt-ring-badge bg-[#1EC960] text-[#0A261B] flex items-center justify-center shrink-0"
+        aria-hidden="true">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+      </span>
+      <span id="toast-message" class="text-[16px] leading-[24px] text-[#0A261B]"></span>
+      <button id="toast-dismiss" type="button" aria-label="Aizvērt paziņojumu"
+        class="ml-auto text-[#227E5A] hover:text-[#0A261B] p-1 cursor-pointer">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =========================
+       * PRIVACY-FIRST ZERO-TRACKER DISPATCHER
+       * ========================= */
+      const trackedEvents = [];
+      window.TritttTrack = {
+        emit: function (name, detail) {
+          const payload = {
+            event: String(name || 'unknown'),
+            meta: detail && detail.meta ? String(detail.meta) : '',
+            ts: Date.now(),
+          };
+          trackedEvents.push(payload);
+          if (trackedEvents.length > 100) trackedEvents.shift();
+          try {
+            window.dispatchEvent(new CustomEvent('trittt:track', { detail: payload }));
+          } catch (_) { }
+          return payload;
+        },
+        getEvents: function () {
+          return trackedEvents.slice();
+        },
+      };
+
+      document.addEventListener('click', function (e) {
+        const target = e.target && e.target.closest ? e.target.closest('[data-track]') : null;
+        if (!target) return;
+        const eventName = target.getAttribute('data-track');
+        const meta = target.getAttribute('data-track-meta') || '';
+        if (eventName) {
+          window.TritttTrack.emit(eventName, { meta: meta });
+        }
+      });
+
+      /* =========================
+       * DATA & CONTENT
+       * ========================= */
+      const APP_SCREENS = {
+        steps: {
+          src: './assets/images/mockup-screen-steps.png',
+          title: 'Šodienas solis un logrīks',
+          desc: 'Dienas soļi, noietā distance, laiks un mērķa progress vienā mierīgā skatienā. Pusnaktī diena sākas no jauna.',
+        },
+        calendar: {
+          src: './assets/images/mockup-screen-calendar.png',
+          title: 'Tavs ceļš kalendārā',
+          desc: 'Katras dienas ritms tīros zaļos gredzenos. Visa vēsture paliek lokāli tavā ierīcē bez mākoņa un konta.',
+        },
+        story: {
+          src: './assets/images/mockup-screen-story.png',
+          title: 'Pastaigas foto stāsts',
+          desc: 'Uzliec dienas soļus, distanci un laiku uz savas īstās pastaigas fotogrāfijas bez mākslīgām medaļām.',
+        },
+        profile: {
+          src: './assets/images/mockup-screen-profile.png',
+          title: 'Mierīgs formas virziens',
+          desc: 'Kopējie kilometri, svars un apkārtmēru pārskats vienā tīrā kartītē bez viedajiem svariem.',
+        },
+      };
+
+      /* =========================
+       * LOGIC HELPERS
+       * ========================= */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function validateContactForm(values) {
+        const errors = {};
+        const trimmedName = values.name.trim();
+        const trimmedEmail = values.email.trim();
+        const trimmedMessage = values.message.trim();
+
+        if (trimmedName.length < 2) {
+          errors.name = 'Ieraksti savu vārdu (vismaz 2 simboli).';
+        }
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!emailPattern.test(trimmedEmail)) {
+          errors.email = 'Pārbaudi e-pasta adresi: tā neizskatās pareiza.';
+        }
+        if (trimmedMessage.length < 10) {
+          errors.message = 'Uzraksti pāris vārdus (vismaz 10 simboli).';
+        }
+        return {
+          valid: Object.keys(errors).length === 0,
+          errors: errors,
+        };
+      }
+
+      /* =========================
+       * TOAST BANNER
+       * ========================= */
+      const toastBanner = document.getElementById('toast-banner');
+      const toastMessageEl = document.getElementById('toast-message');
+      const toastDismiss = document.getElementById('toast-dismiss');
+      let toastTimer = null;
+
+      function hideToast() {
+        toastBanner.classList.add('hidden');
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+          toastTimer = null;
+        }
+      }
+
+      function showToast(msg) {
+        toastMessageEl.textContent = msg;
+        toastBanner.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(hideToast, 5500);
+      }
+
+      toastDismiss.addEventListener('click', hideToast);
+
+      /* =========================
+       * MOBILE MENU & HEADER SCROLL BG
+       * ========================= */
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const mobileIconMenu = document.getElementById('mobile-icon-menu');
+      const mobileIconClose = document.getElementById('mobile-icon-close');
+      let mobileOpen = false;
+
+      function setMobileMenu(open) {
+        mobileOpen = open;
+        mobileToggle.setAttribute('aria-expanded', String(open));
+        mobileToggle.setAttribute('aria-label', open ? 'Aizvērt izvēlni' : 'Atvērt izvēlni');
+        mobileDrawer.classList.toggle('hidden', !open);
+        mobileIconMenu.classList.toggle('hidden', open);
+        mobileIconClose.classList.toggle('hidden', !open);
+        syncHeaderBg();
+      }
+
+      const siteHeader = document.getElementById('site-header');
+      function syncHeaderBg() {
+        if (!siteHeader) return;
+        const solid = window.scrollY > 24 || mobileOpen;
+        siteHeader.classList.toggle('bg-transparent', !solid);
+        siteHeader.classList.toggle('bg-[#0A261B]/95', solid);
+        siteHeader.classList.toggle('backdrop-blur-md', solid);
+        siteHeader.classList.toggle('shadow-[0_8px_24px_-12px_rgba(10,38,27,0.65)]', solid);
+      }
+      window.addEventListener('scroll', syncHeaderBg, { passive: true });
+      syncHeaderBg();
+
+      mobileToggle.addEventListener('click', function () {
+        setMobileMenu(!mobileOpen);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMobileMenu(false);
+        });
+      });
+
+      /* =========================
+       * HERO VIDEO BACKGROUND
+       * ========================= */
+      const heroSection = document.getElementById('hero-section');
+      const heroVideo = document.getElementById('hero-video');
+      const heroPosterFallback = document.getElementById('hero-poster-fallback');
+      const heroSolidFallback = document.getElementById('hero-solid-fallback');
+      let videoFailed = false;
+
+      function updateHeroPlayUI(paused) {
+        heroSection.setAttribute('data-video-state', videoFailed ? 'fallback' : paused ? 'paused' : 'playing');
+      }
+
+      function handleVideoError() {
+        videoFailed = true;
+        heroVideo.classList.add('hidden');
+        heroPosterFallback.classList.remove('hidden');
+        heroSection.setAttribute('data-video-state', 'fallback');
+      }
+
+      heroVideo.addEventListener('error', handleVideoError);
+      heroPosterFallback.addEventListener('error', function () {
+        heroPosterFallback.classList.add('hidden');
+        heroSolidFallback.classList.remove('hidden');
+      });
+      heroVideo.addEventListener('play', function () {
+        updateHeroPlayUI(false);
+      });
+      heroVideo.addEventListener('pause', function () {
+        updateHeroPlayUI(true);
+      });
+
+      (function initHeroVideo() {
+        const prefersReduced =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) {
+          heroVideo.pause();
+          updateHeroPlayUI(true);
+        } else {
+          const p = heroVideo.play();
+          if (p && typeof p.catch === 'function') {
+            p.catch(function () {
+              updateHeroPlayUI(true);
+            });
+          }
+        }
+      })();
+
+      /* =========================
+       * HERO ROTATING 3-WORD HEADLINE
+       * ========================= */
+      (function initHeroHeadlineRotator() {
+        const headlineEl = document.getElementById('hero-headline-text');
+        if (!headlineEl) return;
+        const prefersReduced =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) return;
+
+        const headlines = [
+          'Izej izvēdināt galvu',
+          'Solis pēc soļa',
+          'Ārā ir klusāk',
+          'Ej savā tempā',
+          'Pārspēj vakardienas sevi',
+          'Sašņorē ciešāk. Ejam',
+        ];
+        let idx = 0;
+
+        setInterval(function () {
+          headlineEl.classList.add('opacity-0', '-translate-y-2');
+          setTimeout(function () {
+            idx = (idx + 1) % headlines.length;
+            headlineEl.innerHTML =
+              escapeHtml(headlines[idx]) + '<span class="text-[#18E762]">.</span>';
+            headlineEl.classList.remove('-translate-y-2');
+            headlineEl.classList.add('translate-y-2');
+            requestAnimationFrame(function () {
+              requestAnimationFrame(function () {
+                headlineEl.classList.remove('opacity-0', 'translate-y-2');
+              });
+            });
+          }, 420);
+        }, 4200);
+      })();
+
+      /* =========================
+       * APP SCREEN LIGHTBOX
+       * ========================= */
+      const screenLightbox = document.getElementById('screen-lightbox-modal');
+      const screenLightboxImg = document.getElementById('screen-lightbox-img');
+      const screenLightboxTitle = document.getElementById('screen-lightbox-title');
+      const screenLightboxDesc = document.getElementById('screen-lightbox-desc');
+
+      function openScreenLightbox(key) {
+        const item = APP_SCREENS[key] || APP_SCREENS.steps;
+        screenLightboxImg.setAttribute('src', item.src);
+        screenLightboxImg.setAttribute('alt', item.title);
+        screenLightboxTitle.textContent = item.title;
+        screenLightboxDesc.textContent = item.desc;
+        screenLightbox.classList.remove('hidden');
+      }
+
+      function closeScreenLightbox() {
+        screenLightbox.classList.add('hidden');
+      }
+
+      document.querySelectorAll('[data-open-screen]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openScreenLightbox(btn.getAttribute('data-open-screen'));
+        });
+      });
+      document.getElementById('screen-lightbox-close').addEventListener('click', closeScreenLightbox);
+      screenLightbox.addEventListener('click', function (e) {
+        if (e.target === screenLightbox) closeScreenLightbox();
+      });
+
+      /* =========================
+       * BLOG ARCHIVE TOGGLE
+       * ========================= */
+      const blogContainer = document.getElementById('blog-posts-container');
+      const toggleBlogArchiveBtn = document.getElementById('toggle-blog-archive');
+      let showAllPosts = false;
+
+      toggleBlogArchiveBtn.addEventListener('click', function () {
+        showAllPosts = !showAllPosts;
+        blogContainer.querySelectorAll('[data-blog-archive-item]').forEach(function (el, idx) {
+          if (showAllPosts) {
+            el.classList.remove('hidden');
+            el.classList.remove('is-visible');
+            el.style.setProperty('--reveal-delay', (idx * 90) + 'ms');
+            requestAnimationFrame(function () {
+              requestAnimationFrame(function () {
+                el.classList.add('is-visible');
+              });
+            });
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+        toggleBlogArchiveBtn.setAttribute('aria-expanded', String(showAllPosts));
+        toggleBlogArchiveBtn.textContent = showAllPosts
+          ? 'Rādīt jaunākos 3 rakstus'
+          : 'Vairāk rakstu';
+      });
+
+      /* =========================
+       * APK DOWNLOAD MODAL
+       * ========================= */
+      const apkModal = document.getElementById('apk-modal');
+      const apkIdle = document.getElementById('apk-state-idle');
+      const apkDownloading = document.getElementById('apk-state-downloading');
+      const apkComplete = document.getElementById('apk-state-complete');
+      const apkProgressLabel = document.getElementById('apk-progress-label');
+      const apkProgressBar = document.getElementById('apk-progress-bar');
+      let apkStatus = 'idle';
+      let apkProgress = 0;
+      let downloadTimer = null;
+
+      function setApkState(status, progress) {
+        apkStatus = status;
+        if (typeof progress === 'number') apkProgress = progress;
+        apkIdle.classList.toggle('hidden', status !== 'idle');
+        apkDownloading.classList.toggle('hidden', status !== 'downloading');
+        apkComplete.classList.toggle('hidden', status !== 'complete');
+        apkProgressLabel.textContent = apkProgress + '%';
+        apkProgressBar.style.width = apkProgress + '%';
+      }
+
+      function openApkModal() {
+        setMobileMenu(false);
+        if (downloadTimer) {
+          clearInterval(downloadTimer);
+          downloadTimer = null;
+        }
+        setApkState('idle', 0);
+        apkModal.classList.remove('hidden');
+      }
+
+      function closeApkModal() {
+        if (downloadTimer) {
+          clearInterval(downloadTimer);
+          downloadTimer = null;
+        }
+        apkModal.classList.add('hidden');
+      }
+
+      function startApkDownload() {
+        if (apkStatus === 'downloading') return;
+        setApkState('downloading', 12);
+        downloadTimer = setInterval(function () {
+          const next = Math.min(100, apkProgress + 22);
+          if (next >= 100) {
+            clearInterval(downloadTimer);
+            downloadTimer = null;
+            setApkState('complete', 100);
+            showToast('Trittt_V1.0.apk (~20 MB) lejupielāde sākta. Novelc austiņas. Ejam.');
+          } else {
+            setApkState('downloading', next);
+          }
+        }, 180);
+      }
+
+      document.querySelectorAll('[data-open-apk]').forEach(function (btn) {
+        btn.addEventListener('click', openApkModal);
+      });
+      document.getElementById('apk-modal-close').addEventListener('click', closeApkModal);
+      document.getElementById('apk-done-close').addEventListener('click', closeApkModal);
+      document.getElementById('apk-start-btn').addEventListener('click', startApkDownload);
+      apkModal.addEventListener('click', function (e) {
+        if (e.target === apkModal) closeApkModal();
+      });
+
+      /* =========================
+       * GLOBAL ESCAPE KEY HANDLER
+       * ========================= */
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (!apkModal.classList.contains('hidden')) closeApkModal();
+          if (!screenLightbox.classList.contains('hidden')) closeScreenLightbox();
+        }
+      });
+
+      /* =========================
+       * CONTACT FORM (FormSubmit AJAX -> waltwalter.design@gmail.com + mailto fallback)
+       * ========================= */
+      const CONTACT_EMAIL = 'waltwalter.design@gmail.com';
+      const contactForm = document.getElementById('contact-form');
+      const contactSuccess = document.getElementById('contact-success');
+      const contactSuccessText = document.getElementById('contact-success-text');
+      const contactError = document.getElementById('contact-error');
+      const contactMailtoFallback = document.getElementById('contact-mailto-fallback');
+      const contactSubmitBtn = document.getElementById('contact-submit-btn');
+      const inputName = document.getElementById('contact-name');
+      const inputEmail = document.getElementById('contact-email');
+      const inputMessage = document.getElementById('contact-message');
+      const errorName = document.getElementById('error-name');
+      const errorEmail = document.getElementById('error-email');
+      const errorMessage = document.getElementById('error-message');
+
+      function setFieldError(inputEl, errorEl, message) {
+        if (message) {
+          errorEl.textContent = message;
+          errorEl.classList.remove('hidden');
+          inputEl.setAttribute('aria-invalid', 'true');
+          inputEl.classList.add('border-[#18E762]');
+        } else {
+          errorEl.textContent = '';
+          errorEl.classList.add('hidden');
+          inputEl.setAttribute('aria-invalid', 'false');
+          inputEl.classList.remove('border-[#18E762]');
+        }
+      }
+
+      inputName.addEventListener('input', function () {
+        setFieldError(inputName, errorName, '');
+        contactError.classList.add('hidden');
+      });
+      inputEmail.addEventListener('input', function () {
+        setFieldError(inputEmail, errorEmail, '');
+        contactError.classList.add('hidden');
+      });
+      inputMessage.addEventListener('input', function () {
+        setFieldError(inputMessage, errorMessage, '');
+        contactError.classList.add('hidden');
+      });
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const values = {
+          name: inputName.value,
+          email: inputEmail.value,
+          message: inputMessage.value,
+        };
+        const result = validateContactForm(values);
+        setFieldError(inputName, errorName, result.errors.name || '');
+        setFieldError(inputEmail, errorEmail, result.errors.email || '');
+        setFieldError(inputMessage, errorMessage, result.errors.message || '');
+
+        if (!result.valid) return;
+
+        const name = values.name.trim();
+        const email = values.email.trim();
+        const message = values.message.trim();
+        const subject = 'Jauna ziņa no Trittt.lv: ' + name;
+        const mailtoHref =
+          'mailto:' +
+          CONTACT_EMAIL +
+          '?subject=' +
+          encodeURIComponent(subject) +
+          '&body=' +
+          encodeURIComponent('Vārds: ' + name + '\nE-pasts: ' + email + '\n\n' + message);
+        contactMailtoFallback.setAttribute('href', mailtoHref);
+        contactError.classList.add('hidden');
+
+        if (window.location.protocol === 'file:') {
+          window.location.href = mailtoHref;
+          contactSuccessText.textContent =
+            'Paldies, ' + name + '! Sagatavojām vēstuli tavā e-pastā, atliek vien to nosūtīt. Atbildēsim, tiklīdz pārnāksim no pastaigas.';
+          contactForm.classList.add('hidden');
+          contactSuccess.classList.remove('hidden');
+          window.TritttTrack.emit('contact_form_submit', { meta: 'mailto_local' });
+          showToast('Ziņa sagatavota. Tiekamies uz takas!');
+          return;
+        }
+
+        // Optimistic instant confirmation; email dispatches quietly in the background
+        contactSuccessText.textContent =
+          'Paldies, ' + name + '! Esam saņēmuši tavu ziņu un atbildēsim, tiklīdz pārnāksim no pastaigas.';
+        contactForm.classList.add('hidden');
+        contactSuccess.classList.remove('hidden');
+        window.TritttTrack.emit('contact_form_submit', { meta: 'sent_background' });
+        showToast('Ziņa nosūtīta. Tiekamies uz takas!');
+
+        fetch('https://formsubmit.co/ajax/' + CONTACT_EMAIL, {
+          method: 'POST',
+          keepalive: true,
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            message: message,
+            _subject: subject,
+            _replyto: email,
+            _template: 'table',
+            _captcha: 'false',
+          }),
+        }).catch(function () {
+          window.TritttTrack.emit('contact_form_submit', { meta: 'background_error' });
+        });
+      });
+
+      document.getElementById('contact-reset-btn').addEventListener('click', function () {
+        contactForm.reset();
+        setFieldError(inputName, errorName, '');
+        setFieldError(inputEmail, errorEmail, '');
+        setFieldError(inputMessage, errorMessage, '');
+        contactError.classList.add('hidden');
+        contactSuccess.classList.add('hidden');
+        contactForm.classList.remove('hidden');
+      });
+
+      /* =========================
+       * MOBILE STICKY BOTTOM BAR (IntersectionObserver)
+       * ========================= */
+      const mobileStickyBar = document.getElementById('mobile-sticky-bar');
+      const showcaseCta = document.getElementById('showcase-cta');
+      const siteFooter = document.getElementById('site-footer');
+
+      if (mobileStickyBar && 'IntersectionObserver' in window) {
+        let heroVisible = true;
+        let showcaseVisible = false;
+        let footerVisible = false;
+
+        function syncStickyBar() {
+          const shouldShow = !heroVisible && !showcaseVisible && !footerVisible;
+          mobileStickyBar.classList.toggle('hidden', !shouldShow);
+        }
+
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.target === heroSection) heroVisible = entry.isIntersecting;
+              if (entry.target === showcaseCta) showcaseVisible = entry.isIntersecting;
+              if (entry.target === siteFooter) footerVisible = entry.isIntersecting;
+            });
+            syncStickyBar();
+          },
+          { threshold: 0.05 }
+        );
+
+        observer.observe(heroSection);
+        if (showcaseCta) observer.observe(showcaseCta);
+        if (siteFooter) observer.observe(siteFooter);
+      }
+
+      /* =========================
+       * WALKING KIWI PRELOADER CONTROLLER
+       * Computes exact physical walking velocity from Move.gif foot stride (210 source-px per 200ms frame)
+       * Walks at steady constant pace Left -> Center -> soft arrival -> ease-in-out morph into Full Logo
+       * ========================= */
+      (function initPreloader() {
+        const preloader = document.getElementById('trittt-preloader');
+        const kiwiTrack = document.getElementById('preloader-kiwi-track');
+        const kiwiImg = document.getElementById('preloader-kiwi-img');
+        const kiwiStand = document.getElementById('preloader-kiwi-stand');
+        if (!preloader || !kiwiTrack || !kiwiImg || !kiwiStand) {
+          document.body.classList.remove('preloader-active');
+          return;
+        }
+
+        const prefersReduced =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) {
+          preloader.classList.add('hidden');
+          document.body.classList.remove('preloader-active');
+          return;
+        }
+
+        let finished = false;
+        function finishPreloader() {
+          if (finished) return;
+          finished = true;
+          document.body.classList.remove('preloader-active');
+          preloader.classList.add('is-exiting');
+          setTimeout(function () {
+            preloader.classList.add('hidden');
+          }, 760);
+        }
+
+        // Physical velocity matched to Move.gif (506x441, 200ms/frame, ~210 source-px per step -> 1050 src-px/s)
+        const vw = window.innerWidth || 1280;
+        const renderedH = kiwiImg.getBoundingClientRect().height || (vw >= 640 ? 96 : 80);
+        const renderedW = renderedH * (506 / 441);
+        const startX = -(vw * 0.5 + renderedW * 0.65);
+        const distance = Math.abs(startX);
+        const speedPxPerSec = (renderedH / 441) * 1050; // ~229 px/s desktop (96px), ~190 px/s mobile (80px)
+        const walkDurationMs = Math.max(1200, (distance / speedPxPerSec) * 1000);
+        const decelFraction = 0.08; // Gentle stop only on the final 8% into center
+        let walkStart = null;
+
+        function smoothLinearWithSoftStop(u) {
+          const linEnd = 1 - decelFraction;
+          // Continuous velocity curve: constant slope through linEnd, smooth quadratic deceleration to 0 at u=1
+          const v = 1 / (linEnd + decelFraction * 0.5);
+          if (u <= linEnd) {
+            return v * u;
+          }
+          const t = (u - linEnd) / decelFraction; // 0..1
+          return v * linEnd + v * decelFraction * (t - 0.5 * t * t);
+        }
+
+        function animateWalk(now) {
+          if (walkStart === null) walkStart = now;
+          const u = Math.min(1, (now - walkStart) / walkDurationMs);
+          const progress = smoothLinearWithSoftStop(u);
+          const currentX = startX * (1 - progress);
+
+          kiwiTrack.style.transform = 'translate3d(' + currentX.toFixed(2) + 'px, 0px, 0)';
+
+          if (u < 1) {
+            requestAnimationFrame(animateWalk);
+          } else {
+            kiwiTrack.style.transform = 'translate3d(0px, 0px, 0)';
+            // Freeze instantaneously on Frame 0 standing pose (foot cleanly under Kiwi)
+            kiwiImg.classList.add('hidden');
+            kiwiStand.classList.remove('hidden');
+            // Calm beat standing in center before ease-in-out morph into Full Logo
+            setTimeout(function () {
+              preloader.classList.add('is-morphing');
+            }, 340);
+            setTimeout(finishPreloader, 340 + 820 + 860);
+          }
+        }
+
+        requestAnimationFrame(animateWalk);
+
+        // Safety fallback so preloader can never block the page
+        setTimeout(finishPreloader, walkDurationMs + 3200);
+      })();
+
+      /* =========================
+       * TRITTT "SOLIS" MOTION & INTERACTIVITY ENGINE
+       * 1. Active section nav spy
+       * 2. Fog-lifting staggered scroll reveals (IntersectionObserver)
+       * 3. Scroll-linked forest, banner, and 3D phone parallax (60fps rAF)
+       * 4. Tactile 3D perspective card tilt + soft mint cursor spotlight
+       * 5. Subtle magnetic cursor lift on primary CTAs
+       * ========================= */
+      (function initTritttMotion() {
+        const prefersReduced =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const finePointer =
+          window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+        const heroParallaxBg = document.getElementById('hero-parallax-bg');
+        const heroParallaxContent = document.getElementById('hero-parallax-content');
+        const heroScrollCue = document.getElementById('hero-scroll-cue');
+        const heroPhoneImg = document.querySelector('.trittt-hero-phone-tilt');
+        const parallaxImgs = Array.from(document.querySelectorAll('[data-parallax-img]'));
+        const showcaseFigures = Array.from(document.querySelectorAll('#ieskats figure'));
+        const navLinks = Array.from(document.querySelectorAll('[data-nav-section]'));
+
+        // 1. Scroll-linked hero depth, wide banner parallax & 3D phone glide
+        let scrollTicking = false;
+
+        function updateScrollMotion() {
+          scrollTicking = false;
+          const y = window.scrollY || 0;
+
+          if (heroScrollCue) {
+            const cueOpacity = Math.max(0, 1 - y / 180);
+            heroScrollCue.style.opacity = cueOpacity.toFixed(3);
+            heroScrollCue.style.pointerEvents = cueOpacity < 0.05 ? 'none' : '';
+          }
+
+          if (prefersReduced) return;
+
+          const vh = window.innerHeight || 800;
+
+          // Hero atmospheric depth parallax
+          if (heroSection && y < vh * 1.2) {
+            const ratio = Math.min(1, y / vh);
+            if (heroParallaxBg) {
+              heroParallaxBg.style.transform =
+                'translate3d(0, ' + (ratio * 64).toFixed(1) + 'px, 0)';
+            }
+            if (heroParallaxContent) {
+              heroParallaxContent.style.transform =
+                'translate3d(0, ' + (-ratio * 34).toFixed(1) + 'px, 0)';
+              heroParallaxContent.style.opacity = Math.max(0.15, 1 - ratio * 0.95).toFixed(3);
+            }
+          }
+
+          // Wide banner inner-window parallax (Par Trittt & Kontakti)
+          parallaxImgs.forEach(function (img) {
+            const parent = img.parentElement;
+            if (!parent) return;
+            const rect = parent.getBoundingClientRect();
+            if (rect.bottom < -60 || rect.top > vh + 60) return;
+            const centerOffset = (rect.top + rect.height * 0.5 - vh * 0.5) / vh;
+            const py = Math.max(-28, Math.min(28, centerOffset * 42));
+            img.style.setProperty('--py', py.toFixed(1) + 'px');
+          });
+
+          // 3D App Phone subtle scroll-driven angle + float in #aplikacija
+          if (heroPhoneImg) {
+            const rect = heroPhoneImg.getBoundingClientRect();
+            if (rect.bottom > -80 && rect.top < vh + 80) {
+              const centerOffset = (rect.top + rect.height * 0.5 - vh * 0.5) / vh;
+              const rot = 52 - centerOffset * 6;
+              const floatY = centerOffset * 18;
+              heroPhoneImg.style.setProperty('--phone-rot', rot.toFixed(2) + 'deg');
+              heroPhoneImg.style.setProperty('--phone-y', floatY.toFixed(1) + 'px');
+            }
+          }
+
+          // Subtle alternating depth float on 4 app screen mockups in #ieskats
+          showcaseFigures.forEach(function (fig, idx) {
+            const rect = fig.getBoundingClientRect();
+            if (rect.bottom < -80 || rect.top > vh + 80) return;
+            const centerOffset = (rect.top + rect.height * 0.5 - vh * 0.5) / vh;
+            const dir = idx % 2 === 0 ? -1 : 1;
+            const fy = Math.max(-14, Math.min(14, centerOffset * 18 * dir));
+            fig.style.setProperty('--float-y', fy.toFixed(1) + 'px');
+          });
+        }
+
+        function requestScrollTick() {
+          if (!scrollTicking) {
+            scrollTicking = true;
+            requestAnimationFrame(updateScrollMotion);
+          }
+        }
+
+        window.addEventListener('scroll', requestScrollTick, { passive: true });
+        window.addEventListener('resize', requestScrollTick, { passive: true });
+        updateScrollMotion();
+
+        // 2. Active Section Nav Spy
+        const trackedIds = ['ka-sakt', 'blogs', 'aplikacija', 'par-mums', 'buj', 'kontakti'];
+        const trackedSections = trackedIds
+          .map(function (id) {
+            return document.getElementById(id);
+          })
+          .filter(Boolean);
+
+        function setActiveNav(activeId) {
+          navLinks.forEach(function (link) {
+            link.classList.toggle('is-active', link.getAttribute('data-nav-section') === activeId);
+          });
+        }
+
+        if ('IntersectionObserver' in window && trackedSections.length) {
+          const spyObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  setActiveNav(entry.target.id);
+                }
+              });
+            },
+            { rootMargin: '-32% 0px -52% 0px', threshold: 0.01 }
+          );
+          trackedSections.forEach(function (sec) {
+            spyObserver.observe(sec);
+          });
+        }
+
+        window.addEventListener(
+          'scroll',
+          function () {
+            if ((window.scrollY || 0) < 260) setActiveNav('');
+          },
+          { passive: true }
+        );
+
+        if (prefersReduced) return;
+
+        // 3. Staggered Fog-Lifting Editorial Scroll Reveals
+        document.documentElement.classList.add('trittt-motion-ready');
+
+        const revealGroups = [
+          { selector: 'section[aria-label="Staigāšanas ieguvumi"] article', step: 90 },
+          { selector: '#ka-sakt h2, #ka-sakt h2 + p', step: 80 },
+          { selector: '#ka-sakt article', step: 90 },
+          { selector: '#blogs h2, #blogs h2 + p, #toggle-blog-archive', step: 70 },
+          { selector: '#blog-posts-container > a:not([data-blog-archive-item])', step: 95 },
+          { selector: '#aplikacija h2, #aplikacija h2 + p, #aplikacija li, #aplikacija button[data-open-screen]', step: 75 },
+          { selector: '#ieskats h2, #ieskats h2 + p', step: 80 },
+          { selector: '#ieskats figure', step: 95 },
+          { selector: '#showcase-cta', step: 0 },
+          { selector: '#par-mums article', step: 0 },
+          { selector: '#buj h2, #buj h2 + p', step: 70 },
+          { selector: '#buj details', step: 65 },
+          { selector: '#kontakti .max-w-6xl > div', step: 0 },
+        ];
+
+        const revealTargets = [];
+        revealGroups.forEach(function (grp) {
+          document.querySelectorAll(grp.selector).forEach(function (el, idx) {
+            if (!el.classList.contains('trittt-reveal')) {
+              el.classList.add('trittt-reveal');
+              if (grp.step > 0) {
+                el.style.setProperty('--reveal-delay', Math.min(idx, 5) * grp.step + 'ms');
+              }
+              revealTargets.push(el);
+            }
+          });
+        });
+
+        // Mark archive blog cards as reveal-ready for toggle animation
+        document.querySelectorAll('#blog-posts-container > a[data-blog-archive-item]').forEach(function (el) {
+          el.classList.add('trittt-reveal');
+        });
+
+        // Mark 4 showcase figures for subtle alternating float
+        showcaseFigures.forEach(function (fig) {
+          fig.classList.add('trittt-phone-float-wrap');
+        });
+
+        if ('IntersectionObserver' in window) {
+          const revealObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  revealObserver.unobserve(entry.target);
+                }
+              });
+            },
+            { rootMargin: '0px 0px -6% 0px', threshold: 0.05 }
+          );
+
+          revealTargets.forEach(function (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.94) {
+              el.classList.add('is-visible');
+            } else {
+              revealObserver.observe(el);
+            }
+          });
+        } else {
+          revealTargets.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        }
+
+        // 4. Desktop Interactive Tactile 3D Tilt + Mint Spotlight & Pointer-Follow Phone
+        if (!finePointer) return;
+
+        const tiltCards = document.querySelectorAll(
+          'section[aria-label="Staigāšanas ieguvumi"] article, #blog-posts-container > a, #ka-sakt article'
+        );
+
+        tiltCards.forEach(function (card) {
+          card.classList.add('trittt-tilt-card');
+          card.addEventListener('pointermove', function (e) {
+            const rect = card.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width;
+            const py = (e.clientY - rect.top) / rect.height;
+            const rx = (0.5 - py) * 6.5;
+            const ry = (px - 0.5) * 6.5;
+            card.classList.add('is-tilting');
+            card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+            card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+            card.style.setProperty('--tilt-rx', rx.toFixed(2) + 'deg');
+            card.style.setProperty('--tilt-ry', ry.toFixed(2) + 'deg');
+          });
+          card.addEventListener('pointerleave', function () {
+            card.classList.remove('is-tilting');
+            card.style.setProperty('--tilt-rx', '0deg');
+            card.style.setProperty('--tilt-ry', '0deg');
+          });
+        });
+
+        // Subtle pointer-follow 3D tilt on the main tilted phone in #aplikacija
+        if (heroPhoneImg && heroPhoneImg.parentElement) {
+          const phoneBox = heroPhoneImg.parentElement;
+          phoneBox.addEventListener('pointermove', function (e) {
+            const rect = phoneBox.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width - 0.5;
+            const py = (e.clientY - rect.top) / rect.height - 0.5;
+            heroPhoneImg.style.setProperty('--phone-rx', (-py * 8).toFixed(2) + 'deg');
+            heroPhoneImg.style.setProperty('--phone-ry', (px * 10).toFixed(2) + 'deg');
+          });
+          phoneBox.addEventListener('pointerleave', function () {
+            heroPhoneImg.style.setProperty('--phone-rx', '0deg');
+            heroPhoneImg.style.setProperty('--phone-ry', '0deg');
+          });
+        }
+
+        // Subtle magnetic pull on primary green CTA buttons
+        document
+          .querySelectorAll('.trittt-magnetic, #showcase-cta button, #contact-submit-btn')
+          .forEach(function (btn) {
+            btn.classList.add('trittt-magnetic');
+            btn.addEventListener('pointermove', function (e) {
+              const rect = btn.getBoundingClientRect();
+              const dx = ((e.clientX - rect.left) / rect.width - 0.5) * 8;
+              const dy = ((e.clientY - rect.top) / rect.height - 0.5) * 6;
+              btn.style.transform = 'translate3d(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px, 0)';
+            });
+            btn.addEventListener('pointerleave', function () {
+              btn.style.transform = '';
+            });
+          });
+      })();
+    })();
+  </script>
+</body>
+
+</html>
