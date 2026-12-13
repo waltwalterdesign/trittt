@@ -1,0 +1,19 @@
+{
+  "name": "Trittt · Sašņorē ciešāk. Ejam.",
+  "short_name": "Trittt",
+  "description": "Kluss bezsaistes Android pastaigu pavadonis un soļu skaitītājs bez reklāmām, konta un GPS izsekošanas.",
+  "lang": "lv",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A261B",
+  "theme_color": "#0A261B",
+  "icons": [
+    {
+      "src": "./assets/logo/Logomark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

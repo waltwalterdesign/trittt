@@ -1,0 +1,53 @@
+# Trittt
+
+> Quiet offline Android walking companion and step counter created in Latvia. Tagline: "Sašņorē ciešāk. Ejam." (LV) / "Lace up. Let's walk." (EN). Free (0 €), with no ads, no subscriptions, no in-app purchases, no user account, no cloud servers, no GPS tracking, and no internet permission.
+
+Trittt is built for calm daily walking without ads, accounts, cloud sync, GPS route tracking, or on-screen noise.
+
+Core product facts:
+- Origin and category: Latvia; quiet offline Android walking companion and step counter.
+- Price: 0 € (free, no ads, no subscriptions, no in-app purchases).
+- Platform and package: Android 8.0+, version 1.0, `Trittt_V1.0.apk` (~20 MB), distributed directly as a verified APK from the official website.
+- iOS availability: No iOS (iPhone) version is currently available.
+- Single permission: Phone hardware step sensor only (`android.permission.ACTIVITY_RECOGNITION`).
+- Privacy model: No internet access permission, no GPS route tracking, no user account, no cloud servers, no ads, and no data trackers.
+- Local storage: Step history, walk photo cards, and body measurement notes stay exclusively in local phone memory.
+- Screen 1 (Šodienas soļi / Today's steps): Large daily step count, distance in km, duration, calm frame without noise, and a home screen widget.
+- Screen 2 (Vēstures kalendārs / Calendar history): Monthly and yearly step overview stored locally on the device.
+- Screen 3 (Pastaigas foto kartīte / Walk photo card): Simple photo keepsake with distance, duration, and steps.
+- Screen 4 (Profils un mērījumi / Profile & body measurements): Cumulative steps, total kilometers, and a calm body measurement overview.
+- 4-step APK install: 1) Download `Trittt_V1.0.apk` (confirm «Vienalga lejupielādēt» / "Download anyway" if prompted); 2) Open from the notification bar or «Lejupielādes» / "Downloads"; 3) Allow browser installs once in Android settings and tap «Instalēt» / "Install"; 4) Grant `ACTIVITY_RECOGNITION` on first launch, pocket the phone, and walk.
+- Contact email: `waltwalter.design@gmail.com`
+
+## Core Pages
+
+- [Trittt (LV, kanoniskā pamatversija)](https://waltwalterdesign.github.io/trittt/): Galvenā lapa latviešu valodā par bezsaistes Android soļu skaitītāju, 4 ekrāniem, privātumu, APK instalēšanu un kontaktiem.
+- [Trittt (EN)](https://waltwalterdesign.github.io/trittt/en/): English homepage covering the quiet offline Android step counter, 4 screens, local-only privacy, 4-step APK setup, and contact form.
+
+## Latvian Walking Guides (LV)
+
+- [Novelc austiņas: klusums (2026-11-14)](https://waltwalterdesign.github.io/trittt/blogs/novelc-austinas-klusums.html): 20 minūtes klusumā bez austiņām, 4 posmi (0-5, 5-10, 10-15, 15-20 min) un pusceļa tests.
+- [Zone 2 bez fitnesa drāmas (2026-11-02)](https://waltwalterdesign.github.io/trittt/blogs/zone-2-bez-fitnesa-dramas.html): Sarunas temps jeb Zone 2 bez pulksteņa, sarunas tests un 3 īsi posmi dienā (20+15+30 min = 7+ stundas nedēļā).
+- [Saruna solī: ejam divatā (2026-10-19)](https://waltwalterdesign.github.io/trittt/blogs/saruna-soli-ejam-divata.html): Iešana blakus bez kafejnīcas galda un telefoniem, dabiskas klusuma pauzes un 30 minūtes nedēļā.
+- [Taksis vēl meklē vadītāju (2026-10-06)](https://waltwalterdesign.github.io/trittt/blogs/taksis-vel-mekle-vaditaju.html): 2 km pilsētā kājām (22-25 min, ~2 600 soļu, 0 €) pret gaidīšanu sastrēgumos; 3 reizes nedēļā = 300+ km gadā.
+- [Novembris un slapjš asfalts (2026-09-24)](https://waltwalterdesign.github.io/trittt/blogs/novembris-un-slapjs-asfalts.html): 3 apģērba kārtas pie +2 °C, sausi apavi pie durvīm, atstarotāji un 3 minūšu noteikums tumsā un lietū.
+- [Rīta solis pirms ekrāna (2026-09-10)](https://waltwalterdesign.github.io/trittt/blogs/rita-solis-pirms-ekrana.html): 15 minūšu rīta pastaiga pirms telefona un e-pasta (~1 500 soļu), vakara sagatavošanās un 5 minūšu lietus variants.
+
+## English Walking Guides (EN)
+
+- [Take Off the Headphones: Silence (2026-11-14)](https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html): 20 minutes walking in silence without headphones, 4 phases (0-5, 5-10, 10-15, 15-20 min), and the halfway test.
+- [Zone 2 Without Fitness Drama (2026-11-02)](https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html): Conversational pace (Zone 2) without a sports watch, the talk test, and 3 short daily walks (20+15+30 min = 7+ hours per week).
+- [Conversation in Step: Walking Together (2026-10-19)](https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html): Walking side by side without a cafe table or phones, unforced quiet pauses, and 30 minutes per week.
+- [The Cab Is Still Looking for a Driver (2026-10-06)](https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html): Walking 2 km in the city (22-25 min, ~2,600 steps, 0 €) vs waiting in traffic; 3 times per week = 300+ km per year.
+- [November and Wet Asphalt (2026-09-24)](https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html): 3 clothing layers at +2 °C, dry shoes ready by the door, reflectors, and the 3-minute rule in darkness and rain.
+- [Morning Step Before the Screen (2026-09-10)](https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html): 15-minute morning walk before checking phone or email (~1,500 steps), evening prep, and a 5-minute rain option.
+
+## Direct Download and Contact
+
+- [Trittt v1.0 APK (~20 MB, Android 8.0+)](https://waltwalterdesign.github.io/trittt/assets/downloads/Trittt_V1.0.apk): Direct download of the verified official Android package (`Trittt_V1.0.apk`).
+- [Kontaktforma (LV)](https://waltwalterdesign.github.io/trittt/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `waltwalter.design@gmail.com`.
+- [Contact Form (EN)](https://waltwalterdesign.github.io/trittt/en/#contact): Website contact form in English or direct email to `waltwalter.design@gmail.com`.
+
+## Optional
+
+- [Trittt Full Knowledge Base (LV + EN)](https://waltwalterdesign.github.io/trittt/llms-full.txt): Complete bilingual reference covering technical specs, privacy architecture, 4 screens, APK setup, category comparison, all 6 guides, and FAQ.

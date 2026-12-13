@@ -1,0 +1,54 @@
+# Trittt robots.txt (2026 SEO + AEO + GEO)
+# Note for GitHub Pages project sites: crawlers also inspect domain root
+# https://waltwalterdesign.github.io/robots.txt (RFC 9309). Keep this file
+# in the project root too for full custom-domain readiness.
+
+# Traditional Search & Google AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI Search & Citation Crawlers (AEO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# AI Model Training Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Default Rule
+User-agent: *
+Allow: /
+Disallow: /*.apk$
+Disallow: /*.url$
+
+Sitemap: https://waltwalterdesign.github.io/trittt/sitemap.xml

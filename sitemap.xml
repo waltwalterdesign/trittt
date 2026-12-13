@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepages (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/video/trittt-hero-poster.jpg</image:loc>
+      <image:title>Trittt ikdienas staigāšanas ritms un bezsaistes Android soļu skaitītājs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/mockup-app-main.png</image:loc>
+      <image:title>Trittt Android lietotnes galvenais soļu skaitīšanas ekrāns</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/video/trittt-hero-poster.jpg</image:loc>
+      <image:title>Trittt daily walking rhythm and quiet offline Android step counter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/mockup-app-main.png</image:loc>
+      <image:title>Trittt offline Android step counter home screen</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 1: novelc-austinas-klusums (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/novelc-austinas-klusums.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/novelc-austinas-klusums.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-klusums.jpg</image:loc>
+      <image:title>Pastaiga bez austiņām miglainā Latvijas priežu mežā</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-trail.jpg</image:loc>
+      <image:title>Trittt lietotne rokā uz meža takas</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/novelc-austinas-klusums.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/novelc-austinas-klusums.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-klusums.jpg</image:loc>
+      <image:title>Walking without headphones in a quiet Latvian pine forest</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-trail.jpg</image:loc>
+      <image:title>Trittt offline step counter on a pine boardwalk</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 2: zone-2-bez-fitnesa-dramas (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/zone-2-bez-fitnesa-dramas.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-zone2.jpg</image:loc>
+      <image:title>Raita Zone 2 pastaiga sarunas tempā</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-zone2.jpg</image:loc>
+      <image:title>Trittt profila ekrāns pie upes takas</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/zone-2-bez-fitnesa-dramas.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-zone2.jpg</image:loc>
+      <image:title>Brisk Zone 2 walking at conversational pace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-zone2.jpg</image:loc>
+      <image:title>Trittt profile screen along a misty river trail</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 3: saruna-soli-ejam-divata (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/saruna-soli-ejam-divata.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/saruna-soli-ejam-divata.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-saruna-soli.jpg</image:loc>
+      <image:title>Pastaiga divatā pa koka laipu sarunai bez ekrāniem</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-saruna.jpg</image:loc>
+      <image:title>Trittt pastaigas foto kartīte uz kāpu laipas</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/saruna-soli-ejam-divata.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/saruna-soli-ejam-divata.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-saruna-soli.jpg</image:loc>
+      <image:title>Two friends walking side by side on a coastal boardwalk</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-saruna.jpg</image:loc>
+      <image:title>Trittt walk photo card on a Baltic dune boardwalk</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 4: taksis-vel-mekle-vaditaju (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/taksis-vel-mekle-vaditaju.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/taksis-vel-mekle-vaditaju.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-pilseta.jpg</image:loc>
+      <image:title>Iešana kājām 2 km pa Rīgas pilsētas ielām</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-pilseta.jpg</image:loc>
+      <image:title>Trittt soļu skaitītājs vakara pastaigā pilsētā</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/taksis-vel-mekle-vaditaju.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/taksis-vel-mekle-vaditaju.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-pilseta.jpg</image:loc>
+      <image:title>Walking 2 km across the city instead of waiting in traffic</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-pilseta.jpg</image:loc>
+      <image:title>Trittt step counter during an evening city walk</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 5: novembris-un-slapjs-asfalts (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/novembris-un-slapjs-asfalts.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/novembris-un-slapjs-asfalts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-novembris.jpg</image:loc>
+      <image:title>Staigāšana lietū un aukstā laikā novembrī</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-novembris.jpg</image:loc>
+      <image:title>Trittt vēstures kalendārs novembra pastaigā parkā</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/novembris-un-slapjs-asfalts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/novembris-un-slapjs-asfalts.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-novembris.jpg</image:loc>
+      <image:title>Walking in rain and cold November weather</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-novembris.jpg</image:loc>
+      <image:title>Trittt calendar history on a wet November walk</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog Article 6: rita-solis-pirms-ekrana (LV + EN) -->
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/blogs/rita-solis-pirms-ekrana.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/rita-solis-pirms-ekrana.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-rits.jpg</image:loc>
+      <image:title>Rīta pastaiga pirms darba un telefona ekrāna</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-rits.jpg</image:loc>
+      <image:title>15 minūšu rīta pastaiga miglainā parka alejā</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://waltwalterdesign.github.io/trittt/blogs/rita-solis-pirms-ekrana.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://waltwalterdesign.github.io/trittt/en/blogs/rita-solis-pirms-ekrana.html" />
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/companion-phone-rits.jpg</image:loc>
+      <image:title>15-minute morning walk before checking phone or email</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://waltwalterdesign.github.io/trittt/assets/images/blog-rits.jpg</image:loc>
+      <image:title>Quiet early morning walk along a misty park lane</image:title>
+    </image:image>
+  </url>
+
+</urlset>
