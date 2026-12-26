@@ -7,7 +7,7 @@ Trittt is built for calm daily walking without ads, accounts, cloud sync, GPS ro
 Core product facts:
 - Origin and category: Latvia; quiet offline Android walking companion and step counter.
 - Price: 0 € (free, no ads, no subscriptions, no in-app purchases).
-- Platform and package: Android 8.0+, version 1.0, `Trittt_V1.0.apk` (~20 MB), distributed directly as a verified APK from the official website.
+- Platform and package: Android 8.0+, version 1.0, `Trittt_v1.0.1.apk` (~20 MB), distributed directly as a verified APK from the official website.
 - iOS availability: No iOS (iPhone) version is currently available.
 - Single permission: Phone hardware step sensor only (`android.permission.ACTIVITY_RECOGNITION`).
 - Privacy model: No internet access permission, no GPS route tracking, no user account, no cloud servers, no ads, and no data trackers.
@@ -16,7 +16,7 @@ Core product facts:
 - Screen 2 (Vēstures kalendārs / Calendar history): Monthly and yearly step overview stored locally on the device.
 - Screen 3 (Pastaigas foto kartīte / Walk photo card): Simple photo keepsake with distance, duration, and steps.
 - Screen 4 (Profils un mērījumi / Profile & body measurements): Cumulative steps, total kilometers, and a calm body measurement overview.
-- 4-step APK install: 1) Download `Trittt_V1.0.apk` (confirm «Vienalga lejupielādēt» / "Download anyway" if prompted); 2) Open from the notification bar or «Lejupielādes» / "Downloads"; 3) Allow browser installs once in Android settings and tap «Instalēt» / "Install"; 4) Grant `ACTIVITY_RECOGNITION` on first launch, pocket the phone, and walk.
+- 4-step APK install: 1) Download `Trittt_v1.0.1.apk` (confirm «Vienalga lejupielādēt» / "Download anyway" if prompted); 2) Open from the notification bar or «Lejupielādes» / "Downloads"; 3) Allow browser installs once in Android settings and tap «Instalēt» / "Install"; 4) Grant `ACTIVITY_RECOGNITION` on first launch, pocket the phone, and walk.
 - Contact email: `waltwalter.design@gmail.com`
 
 ## Core Pages
@@ -44,7 +44,7 @@ Core product facts:
 
 ## Direct Download and Contact
 
-- [Trittt v1.0 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_V1.0.apk): Direct download of the verified official Android package (`Trittt_V1.0.apk`).
+- [Trittt v1.0 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk): Direct download of the verified official Android package (`Trittt_v1.0.1.apk`).
 - [Kontaktforma (LV)](https://trittt.lv/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `waltwalter.design@gmail.com`.
 - [Contact Form (EN)](https://trittt.lv/en/#contact): Website contact form in English or direct email to `waltwalter.design@gmail.com`.
 

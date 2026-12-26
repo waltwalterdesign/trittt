@@ -18,8 +18,8 @@
 | Platform | Android 8.0+ |
 | iOS (iPhone) Status | Not currently available |
 | Current Version | 1.0 |
-| Package Name & Size | `Trittt_V1.0.apk` (~20 MB) |
-| Direct APK Download | https://trittt.lv/assets/downloads/Trittt_V1.0.apk |
+| Package Name & Size | `Trittt_v1.0.1.apk` (~20 MB) |
+| Direct APK Download | https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk |
 | Distribution Method | Distributed directly as a verified APK from the official website |
 | Required System Permission | `android.permission.ACTIVITY_RECOGNITION` (hardware step sensor only) |
 | Network, GPS, Cloud & Trackers | None (no internet permission, no GPS tracking, no user account, no cloud servers, no ads, no data trackers) |
@@ -44,8 +44,8 @@ Kanoniskā mājaslapa latviešu valodā: https://trittt.lv/
 ### Platforma un izplatīšana
 - Operētājsistēma: Android 8.0 vai jaunāka versija.
 - Versija: 1.0.
-- Instalācijas fails: `Trittt_V1.0.apk` (~20 MB).
-- Tiešā lejupielādes saite: https://trittt.lv/assets/downloads/Trittt_V1.0.apk
+- Instalācijas fails: `Trittt_v1.0.1.apk` (~20 MB).
+- Tiešā lejupielādes saite: https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk
 - Izplatīšanas veids: lietotne šobrīd tiek izplatīta tieši kā pārbaudīts APK fails no oficiālās mājaslapas.
 - iOS (iPhone) atbalsts: iOS (iPhone) versijas pašlaik nav.
 
@@ -66,7 +66,7 @@ Kanoniskā mājaslapa latviešu valodā: https://trittt.lv/
 
 ## 4. APK instalēšana Android tālrunī 4 soļos (LV)
 
-1. Lejupielādē failu `Trittt_V1.0.apk` no oficiālās vietnes (https://trittt.lv/assets/downloads/Trittt_V1.0.apk). Ja pārlūks rāda standarta brīdinājumu par APK failu, apstiprini izvēli «Vienalga lejupielādēt».
+1. Lejupielādē failu `Trittt_v1.0.1.apk` no oficiālās vietnes (https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk). Ja pārlūks rāda standarta brīdinājumu par APK failu, apstiprini izvēli «Vienalga lejupielādēt».
 2. Atver lejupielādēto failu tālruņa paziņojumu joslā vai mapē «Lejupielādes».
 3. Android iestatījumos vienreiz atļauj pārlūkam instalēt lietotnes un spied «Instalēt».
 4. Pirmajā atvēršanā atļauj piekļuvi kustības jeb soļu sensoram (`ACTIVITY_RECOGNITION`), ieliec telefonu kabatā un dodies ceļā.
@@ -128,7 +128,7 @@ Jā. Trittt ir bezsaistes lietotne: soļu uzskaitei izmanto tālruņa aparatūra
 Pašlaik iOS (iPhone) versijas nav. Trittt ir pieejama Android 8.0+ ierīcēm.
 
 **Kā lejupielādēt un instalēt Trittt?**
-Lietotne tiek izplatīta tieši kā pārbaudīts APK fails (`Trittt_V1.0.apk`, ~20 MB) no oficiālās mājaslapas: https://trittt.lv/assets/downloads/Trittt_V1.0.apk. Instalēšanai nepieciešami 4 soļi: lejupielādēt failu (apstiprinot «Vienalga lejupielādēt», ja pārlūks jautā), atvērt failu no paziņojumu joslas vai mapes «Lejupielādes», vienreiz atļaut pārlūkam instalēt lietotnes Android iestatījumos un nospiest «Instalēt», pēc tam pirmajā atvēršanā atļaut `ACTIVITY_RECOGNITION`.
+Lietotne tiek izplatīta tieši kā pārbaudīts APK fails (`Trittt_v1.0.1.apk`, ~20 MB) no oficiālās mājaslapas: https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk. Instalēšanai nepieciešami 4 soļi: lejupielādēt failu (apstiprinot «Vienalga lejupielādēt», ja pārlūks jautā), atvērt failu no paziņojumu joslas vai mapes «Lejupielādes», vienreiz atļaut pārlūkam instalēt lietotnes Android iestatījumos un nospiest «Instalēt», pēc tam pirmajā atvēršanā atļaut `ACTIVITY_RECOGNITION`.
 
 **Kādi ekrāni ir lietotnē?**
 Lietotnē ir 4 ekrāni: Šodienas soļi (ar sākumekrāna logrīku), Vēstures kalendārs, Pastaigas foto kartīte un Profils un mērījumi.
@@ -153,8 +153,8 @@ English website: https://trittt.lv/en/
 ### Platform and Distribution
 - Operating system: Android 8.0 or newer.
 - Current version: 1.0.
-- Package file: `Trittt_V1.0.apk` (~20 MB).
-- Direct download URL: https://trittt.lv/assets/downloads/Trittt_V1.0.apk
+- Package file: `Trittt_v1.0.1.apk` (~20 MB).
+- Direct download URL: https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk
 - Distribution: Currently distributed directly as a verified APK file from the official Trittt website.
 - iOS (iPhone) availability: No iOS (iPhone) version is currently available.
 
@@ -175,7 +175,7 @@ English website: https://trittt.lv/en/
 
 ## 11. 4-Step Android APK Installation Guide (EN)
 
-1. Download `Trittt_V1.0.apk` from the official website (https://trittt.lv/assets/downloads/Trittt_V1.0.apk). If the browser displays a standard APK download notice, confirm "Download anyway".
+1. Download `Trittt_v1.0.1.apk` from the official website (https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk). If the browser displays a standard APK download notice, confirm "Download anyway".
 2. Open the file from the Android notification bar or the "Downloads" folder.
 3. Allow your browser once to install apps in Android settings, then tap "Install".
 4. On first launch, allow access to the motion / step sensor (`ACTIVITY_RECOGNITION`), place the phone in your pocket, and start walking.
@@ -237,7 +237,7 @@ Yes. Trittt counts steps offline using the hardware step sensor, without GPS rou
 No. There is currently no iOS (iPhone) version. Trittt is available for Android 8.0+ devices.
 
 **How do I download and install Trittt on Android?**
-Download the verified official APK (`Trittt_V1.0.apk`, ~20 MB) from https://trittt.lv/assets/downloads/Trittt_V1.0.apk. Confirm "Download anyway" if prompted, open the file from notifications or "Downloads", allow browser app installs once in Android settings and tap "Install", then grant `ACTIVITY_RECOGNITION` on first open.
+Download the verified official APK (`Trittt_v1.0.1.apk`, ~20 MB) from https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk. Confirm "Download anyway" if prompted, open the file from notifications or "Downloads", allow browser app installs once in Android settings and tap "Install", then grant `ACTIVITY_RECOGNITION` on first open.
 
 **What screens does Trittt include?**
 Trittt has 4 screens: Today's steps (plus a home screen widget), Calendar history, Walk photo card, and Profile and body measurements.
@@ -266,7 +266,7 @@ Email `waltwalter.design@gmail.com` or use the English contact form at https://t
 14. https://trittt.lv/en/blogs/rita-solis-pirms-ekrana
 
 ### Direct Resources and Contacts
-- APK Package: https://trittt.lv/assets/downloads/Trittt_V1.0.apk
+- APK Package: https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk
 - Compact AI Index: https://trittt.lv/llms.txt
 - Contact Form (LV): https://trittt.lv/#kontakti
 - Contact Form (EN): https://trittt.lv/en/#contact
