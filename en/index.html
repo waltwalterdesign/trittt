@@ -232,37 +232,37 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "url": "https://trittt.lv/en/blogs/novelc-austinas-klusums.html",
+          "url": "https://trittt.lv/en/blogs/novelc-austinas-klusums",
           "name": "Take off your headphones: how 20 quiet minutes clear a crowded head"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "url": "https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas.html",
+          "url": "https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas",
           "name": "Zone 2 without the fitness drama: how a steady stride keeps you in shape"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "url": "https://trittt.lv/en/blogs/saruna-soli-ejam-divata.html",
+          "url": "https://trittt.lv/en/blogs/saruna-soli-ejam-divata",
           "name": "Talking in stride: why real conversations come easier side by side"
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "url": "https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju.html",
+          "url": "https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju",
           "name": "Your ride is still looking for a driver. You'd be halfway there by now."
         },
         {
           "@type": "ListItem",
           "position": 5,
-          "url": "https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts.html",
+          "url": "https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts",
           "name": "November, wet asphalt, and morning mist: how to keep going"
         },
         {
           "@type": "ListItem",
           "position": 6,
-          "url": "https://trittt.lv/en/blogs/rita-solis-pirms-ekrana.html",
+          "url": "https://trittt.lv/en/blogs/rita-solis-pirms-ekrana",
           "name": "Morning steps before the first screen: how 15 minutes outside settle your day"
         }
       ]
@@ -1012,7 +1012,7 @@
           sessionStorage.removeItem('trittt_from_blog');
           sessionStorage.removeItem('trittt_skip_preloader');
         } catch (_) {}
-        var fromBlogRef = /\/blogs\/[^/]+\.html|\/trittt\/(?:index\.html)?$/i.test(document.referrer || '');
+        var fromBlogRef = /\/blogs\/[^/]+|trittt\.lv\/(?:index\.html)?$/i.test(document.referrer || '');
         var isBot = /bot|crawl|spider|slurp|lighthouse|pagespeed|googleother|oai-searchbot|chatgpt|perplexity|claudebot|bingpreview/i.test(navigator.userAgent || '') || navigator.webdriver === true;
 
         function forceScrollTop() {
@@ -1087,7 +1087,7 @@
           class="hidden md:flex min-w-0 items-center justify-end gap-3.5 lg:gap-6 pr-2 lg:pr-6">
           <div role="group" aria-label="Language selector"
             class="mr-auto inline-flex items-center rounded-full border-[2.5px] border-[#18E762] bg-[#0A261B]/80 p-0.5 text-[13px] leading-[18px] shadow-[0_6px_18px_-6px_rgba(24,231,98,0.3)] shrink-0">
-            <a href="../index.html" hreflang="lv" lang="lv" data-lang-switch="lv"
+            <a href="../" hreflang="lv" lang="lv" data-lang-switch="lv"
               class="px-2.5 py-0.5 rounded-full text-[#E9FFED]/85 hover:text-[#18E762] transition-colors whitespace-nowrap">LV</a>
             <span aria-current="true"
               class="px-2.5 py-0.5 rounded-full bg-[#18E762] text-[#0A261B] whitespace-nowrap">EN</span>
@@ -1110,7 +1110,7 @@
         <div class="md:hidden flex justify-start">
           <div role="group" aria-label="Language selector"
             class="inline-flex items-center rounded-full border-[2.5px] border-[#18E762] bg-[#0A261B]/80 p-0.5 text-[12px] leading-[16px] shadow-[0_6px_18px_-6px_rgba(24,231,98,0.3)] shrink-0">
-            <a href="../index.html" hreflang="lv" lang="lv" data-lang-switch="lv"
+            <a href="../" hreflang="lv" lang="lv" data-lang-switch="lv"
               class="px-2 py-0.5 rounded-full text-[#E9FFED]/85 hover:text-[#18E762] transition-colors whitespace-nowrap">LV</a>
             <span aria-current="true"
               class="px-2 py-0.5 rounded-full bg-[#18E762] text-[#0A261B] whitespace-nowrap">EN</span>
@@ -1478,7 +1478,7 @@
 
           <div id="blog-posts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             <!-- Post 1 -->
-            <a href="./blogs/novelc-austinas-klusums.html" data-track="blog_post_open"
+            <a href="./blogs/novelc-austinas-klusums" data-track="blog_post_open"
               data-track-meta="novelc-austinas-klusums"
               class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-klusums.jpg"
@@ -1513,7 +1513,7 @@
             </a>
 
             <!-- Post 2 -->
-            <a href="./blogs/zone-2-bez-fitnesa-dramas.html" data-track="blog_post_open"
+            <a href="./blogs/zone-2-bez-fitnesa-dramas" data-track="blog_post_open"
               data-track-meta="zone-2-bez-fitnesa-dramas"
               class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-zone2.jpg"
@@ -1548,7 +1548,7 @@
             </a>
 
             <!-- Post 3 -->
-            <a href="./blogs/saruna-soli-ejam-divata.html" data-track="blog_post_open"
+            <a href="./blogs/saruna-soli-ejam-divata" data-track="blog_post_open"
               data-track-meta="saruna-soli-ejam-divata"
               class="group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-saruna-soli.jpg"
@@ -1583,7 +1583,7 @@
             </a>
 
             <!-- Post 4 -->
-            <a href="./blogs/taksis-vel-mekle-vaditaju.html" data-blog-archive-item data-track="blog_post_open"
+            <a href="./blogs/taksis-vel-mekle-vaditaju" data-blog-archive-item data-track="blog_post_open"
               data-track-meta="taksis-vel-mekle-vaditaju"
               class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-pilseta.jpg"
@@ -1618,7 +1618,7 @@
             </a>
 
             <!-- Post 5 -->
-            <a href="./blogs/novembris-un-slapjs-asfalts.html" data-blog-archive-item data-track="blog_post_open"
+            <a href="./blogs/novembris-un-slapjs-asfalts" data-blog-archive-item data-track="blog_post_open"
               data-track-meta="novembris-un-slapjs-asfalts"
               class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-novembris.jpg"
@@ -1653,7 +1653,7 @@
             </a>
 
             <!-- Post 6 -->
-            <a href="./blogs/rita-solis-pirms-ekrana.html" data-blog-archive-item data-track="blog_post_open"
+            <a href="./blogs/rita-solis-pirms-ekrana" data-blog-archive-item data-track="blog_post_open"
               data-track-meta="rita-solis-pirms-ekrana"
               class="hidden group relative rounded-[28px] overflow-hidden aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5] bg-[#0A261B] border border-[#227E5A]/20 shadow-[0_18px_40px_-18px_rgba(10,38,27,0.35)] flex flex-col justify-end">
               <img src="../assets/images/blog-rits.jpg"
@@ -2274,32 +2274,32 @@
             </p>
             <ul class="space-y-2.5 text-[15px] leading-[22px]">
               <li>
-                <a href="./blogs/novelc-austinas-klusums.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/novelc-austinas-klusums" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   Take off your headphones: 20 minutes of quiet
                 </a>
               </li>
               <li>
-                <a href="./blogs/zone-2-bez-fitnesa-dramas.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/zone-2-bez-fitnesa-dramas" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   Zone 2 without the fitness drama
                 </a>
               </li>
               <li>
-                <a href="./blogs/saruna-soli-ejam-divata.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/saruna-soli-ejam-divata" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   Talking in stride: why conversations flow easier
                 </a>
               </li>
               <li>
-                <a href="./blogs/taksis-vel-mekle-vaditaju.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/taksis-vel-mekle-vaditaju" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   Your ride is still looking for a driver
                 </a>
               </li>
               <li>
-                <a href="./blogs/novembris-un-slapjs-asfalts.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/novembris-un-slapjs-asfalts" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   November, wet asphalt, and morning mist
                 </a>
               </li>
               <li>
-                <a href="./blogs/rita-solis-pirms-ekrana.html" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
+                <a href="./blogs/rita-solis-pirms-ekrana" class="text-[#E9FFED]/80 hover:text-[#18E762] transition-colors">
                   Morning steps before the first screen
                 </a>
               </li>
@@ -2730,7 +2730,7 @@
           };
           const mappedHash = hashMap[window.location.hash];
           if (mappedHash) {
-            link.setAttribute('href', '../index.html' + mappedHash);
+            link.setAttribute('href', '../' + mappedHash);
           }
         });
       });
@@ -3384,6 +3384,60 @@
             });
           });
       })();
+    })();
+  </script>
+  <script id="trittt-clean-urls">
+    (function () {
+      function cleanPathAndHash() {
+        var path = window.location.pathname;
+        var changed = false;
+        if (path.endsWith('/index.html')) {
+          path = path.slice(0, -10);
+          changed = true;
+        }
+        if (changed || window.location.hash) {
+          history.replaceState(null, '', path + window.location.search);
+        }
+      }
+
+      function scrollToTarget(id) {
+        if (!id || id === 'top') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        var el = document.getElementById(id);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      var initialHash = window.location.hash ? window.location.hash.slice(1) : '';
+      cleanPathAndHash();
+
+      if (initialHash) {
+        window.addEventListener('load', function () {
+          setTimeout(function () { scrollToTarget(initialHash); }, 60);
+          if (initialHash !== 'top') {
+            setTimeout(function () { scrollToTarget(initialHash); }, 950);
+          }
+        });
+      }
+
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest('a[href^="#"]');
+        if (!link) return;
+        var href = link.getAttribute('href');
+        if (!href || href.charAt(0) !== '#') return;
+        e.preventDefault();
+        scrollToTarget(href.slice(1));
+        cleanPathAndHash();
+      });
+
+      window.addEventListener('hashchange', function () {
+        var h = window.location.hash ? window.location.hash.slice(1) : '';
+        cleanPathAndHash();
+        if (h) scrollToTarget(h);
+      });
     })();
   </script>
 </body>

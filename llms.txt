@@ -26,21 +26,21 @@ Core product facts:
 
 ## Latvian Walking Guides (LV)
 
-- [Novelc austiņas: klusums (2026-11-14)](https://trittt.lv/blogs/novelc-austinas-klusums.html): 20 minūtes klusumā bez austiņām, 4 posmi (0-5, 5-10, 10-15, 15-20 min) un pusceļa tests.
-- [Zone 2 bez fitnesa drāmas (2026-11-02)](https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas.html): Sarunas temps jeb Zone 2 bez pulksteņa, sarunas tests un 3 īsi posmi dienā (20+15+30 min = 7+ stundas nedēļā).
-- [Saruna solī: ejam divatā (2026-10-19)](https://trittt.lv/blogs/saruna-soli-ejam-divata.html): Iešana blakus bez kafejnīcas galda un telefoniem, dabiskas klusuma pauzes un 30 minūtes nedēļā.
-- [Taksis vēl meklē vadītāju (2026-10-06)](https://trittt.lv/blogs/taksis-vel-mekle-vaditaju.html): 2 km pilsētā kājām (22-25 min, ~2 600 soļu, 0 €) pret gaidīšanu sastrēgumos; 3 reizes nedēļā = 300+ km gadā.
-- [Novembris un slapjš asfalts (2026-09-24)](https://trittt.lv/blogs/novembris-un-slapjs-asfalts.html): 3 apģērba kārtas pie +2 °C, sausi apavi pie durvīm, atstarotāji un 3 minūšu noteikums tumsā un lietū.
-- [Rīta solis pirms ekrāna (2026-09-10)](https://trittt.lv/blogs/rita-solis-pirms-ekrana.html): 15 minūšu rīta pastaiga pirms telefona un e-pasta (~1 500 soļu), vakara sagatavošanās un 5 minūšu lietus variants.
+- [Novelc austiņas: klusums (2026-11-14)](https://trittt.lv/blogs/novelc-austinas-klusums): 20 minūtes klusumā bez austiņām, 4 posmi (0-5, 5-10, 10-15, 15-20 min) un pusceļa tests.
+- [Zone 2 bez fitnesa drāmas (2026-11-02)](https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas): Sarunas temps jeb Zone 2 bez pulksteņa, sarunas tests un 3 īsi posmi dienā (20+15+30 min = 7+ stundas nedēļā).
+- [Saruna solī: ejam divatā (2026-10-19)](https://trittt.lv/blogs/saruna-soli-ejam-divata): Iešana blakus bez kafejnīcas galda un telefoniem, dabiskas klusuma pauzes un 30 minūtes nedēļā.
+- [Taksis vēl meklē vadītāju (2026-10-06)](https://trittt.lv/blogs/taksis-vel-mekle-vaditaju): 2 km pilsētā kājām (22-25 min, ~2 600 soļu, 0 €) pret gaidīšanu sastrēgumos; 3 reizes nedēļā = 300+ km gadā.
+- [Novembris un slapjš asfalts (2026-09-24)](https://trittt.lv/blogs/novembris-un-slapjs-asfalts): 3 apģērba kārtas pie +2 °C, sausi apavi pie durvīm, atstarotāji un 3 minūšu noteikums tumsā un lietū.
+- [Rīta solis pirms ekrāna (2026-09-10)](https://trittt.lv/blogs/rita-solis-pirms-ekrana): 15 minūšu rīta pastaiga pirms telefona un e-pasta (~1 500 soļu), vakara sagatavošanās un 5 minūšu lietus variants.
 
 ## English Walking Guides (EN)
 
-- [Take Off the Headphones: Silence (2026-11-14)](https://trittt.lv/en/blogs/novelc-austinas-klusums.html): 20 minutes walking in silence without headphones, 4 phases (0-5, 5-10, 10-15, 15-20 min), and the halfway test.
-- [Zone 2 Without Fitness Drama (2026-11-02)](https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas.html): Conversational pace (Zone 2) without a sports watch, the talk test, and 3 short daily walks (20+15+30 min = 7+ hours per week).
-- [Conversation in Step: Walking Together (2026-10-19)](https://trittt.lv/en/blogs/saruna-soli-ejam-divata.html): Walking side by side without a cafe table or phones, unforced quiet pauses, and 30 minutes per week.
-- [The Cab Is Still Looking for a Driver (2026-10-06)](https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju.html): Walking 2 km in the city (22-25 min, ~2,600 steps, 0 €) vs waiting in traffic; 3 times per week = 300+ km per year.
-- [November and Wet Asphalt (2026-09-24)](https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts.html): 3 clothing layers at +2 °C, dry shoes ready by the door, reflectors, and the 3-minute rule in darkness and rain.
-- [Morning Step Before the Screen (2026-09-10)](https://trittt.lv/en/blogs/rita-solis-pirms-ekrana.html): 15-minute morning walk before checking phone or email (~1,500 steps), evening prep, and a 5-minute rain option.
+- [Take Off the Headphones: Silence (2026-11-14)](https://trittt.lv/en/blogs/novelc-austinas-klusums): 20 minutes walking in silence without headphones, 4 phases (0-5, 5-10, 10-15, 15-20 min), and the halfway test.
+- [Zone 2 Without Fitness Drama (2026-11-02)](https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas): Conversational pace (Zone 2) without a sports watch, the talk test, and 3 short daily walks (20+15+30 min = 7+ hours per week).
+- [Conversation in Step: Walking Together (2026-10-19)](https://trittt.lv/en/blogs/saruna-soli-ejam-divata): Walking side by side without a cafe table or phones, unforced quiet pauses, and 30 minutes per week.
+- [The Cab Is Still Looking for a Driver (2026-10-06)](https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju): Walking 2 km in the city (22-25 min, ~2,600 steps, 0 €) vs waiting in traffic; 3 times per week = 300+ km per year.
+- [November and Wet Asphalt (2026-09-24)](https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts): 3 clothing layers at +2 °C, dry shoes ready by the door, reflectors, and the 3-minute rule in darkness and rain.
+- [Morning Step Before the Screen (2026-09-10)](https://trittt.lv/en/blogs/rita-solis-pirms-ekrana): 15-minute morning walk before checking phone or email (~1,500 steps), evening prep, and a 5-minute rain option.
 
 ## Direct Download and Contact
 

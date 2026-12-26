@@ -87,27 +87,27 @@ Kanoniskā mājaslapa latviešu valodā: https://trittt.lv/
 ## 6. Bloga raksti un pastaigu ceļveži (LV)
 
 ### 6.1. Novelc austiņas: klusums (2026-11-14)
-- URL: https://trittt.lv/blogs/novelc-austinas-klusums.html
+- URL: https://trittt.lv/blogs/novelc-austinas-klusums
 - Kopsavilkums: Praktisks 20 minūšu pastaigas formāts klusumā bez austiņām. Raksts sadala pastaigu 4 posmos (0-5 min, 5-10 min, 10-15 min un 15-20 min) un apraksta pusceļa testu ikdienas ritma vērošanai bez fona audio.
 
 ### 6.2. Zone 2 bez fitnesa drāmas (2026-11-02)
-- URL: https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas.html
+- URL: https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas
 - Kopsavilkums: Kā noturēt sarunas tempu jeb Zone 2 bez sporta pulksteņa. Rakstā aprakstīts vienkāršais sarunas tests un dienas sadalījums 3 īsos posmos (20 + 15 + 30 minūtes), kas nedēļā kopā veido 7+ stundas pastaigu.
 
 ### 6.3. Saruna solī: ejam divatā (2026-10-19)
-- URL: https://trittt.lv/blogs/saruna-soli-ejam-divata.html
+- URL: https://trittt.lv/blogs/saruna-soli-ejam-divata
 - Kopsavilkums: Iešana blakus divatā bez kafejnīcas galda un telefoniem rokās. Raksts pievēršas tam, kā pastaiga kustībā atļauj dabiskas klusuma pauzes, un piedāvā vienkāršu 30 minūšu nedēļas paradumu.
 
 ### 6.4. Taksis vēl meklē vadītāju (2026-10-06)
-- URL: https://trittt.lv/blogs/taksis-vel-mekle-vaditaju.html
+- URL: https://trittt.lv/blogs/taksis-vel-mekle-vaditaju
 - Kopsavilkums: 2 km pilsētas posma salīdzinājums kājām (22-25 minūtes, aptuveni 2 600 soļu, 0 €) pret gaidīšanu sastrēgumos. Šādu posmu noejot kājām 3 reizes nedēļā, gada laikā sakrājas 300+ km.
 
 ### 6.5. Novembris un slapjš asfalts (2026-09-24)
-- URL: https://trittt.lv/blogs/novembris-un-slapjs-asfalts.html
+- URL: https://trittt.lv/blogs/novembris-un-slapjs-asfalts
 - Kopsavilkums: Praktiska sagatavošanās vēsam un mitram laikam: 3 apģērba kārtas pie +2 °C, sausi apavi gatavībā pie durvīm, atstarotāji redzamībai un 3 minūšu noteikums iziešanai tumsā un lietū.
 
 ### 6.6. Rīta solis pirms ekrāna (2026-09-10)
-- URL: https://trittt.lv/blogs/rita-solis-pirms-ekrana.html
+- URL: https://trittt.lv/blogs/rita-solis-pirms-ekrana
 - Kopsavilkums: 15 minūšu rīta pastaiga pirms telefona un e-pasta atvēršanas (aptuveni 1 500 soļu). Rakstā iekļauta vakara sagatavošanās kārtība un īsais 5 minūšu variants lietainiem rītiem.
 
 ## 7. Biežāk uzdotie jautājumi (BUJ, LV)
@@ -196,27 +196,27 @@ English website: https://trittt.lv/en/
 ## 13. Walking Guides and Blog Articles (EN)
 
 ### 13.1. Take Off the Headphones: Silence (2026-11-14)
-- URL: https://trittt.lv/en/blogs/novelc-austinas-klusums.html
+- URL: https://trittt.lv/en/blogs/novelc-austinas-klusums
 - Summary: A 20-minute walk in silence without headphones, broken into 4 phases (0-5 min, 5-10 min, 10-15 min, and 15-20 min) along with the halfway test for noticing walking rhythm without background audio.
 
 ### 13.2. Zone 2 Without Fitness Drama (2026-11-02)
-- URL: https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas.html
+- URL: https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas
 - Summary: Keeping a conversational pace (Zone 2) without a sports watch, using the talk test and 3 short daily walking blocks (20 + 15 + 30 minutes) that add up to 7+ hours per week.
 
 ### 13.3. Conversation in Step: Walking Together (2026-10-19)
-- URL: https://trittt.lv/en/blogs/saruna-soli-ejam-divata.html
+- URL: https://trittt.lv/en/blogs/saruna-soli-ejam-divata
 - Summary: Walking side by side without a cafe table or phones in hand, leaving room for unforced quiet pauses as a simple 30-minute weekly routine.
 
 ### 13.4. The Cab Is Still Looking for a Driver (2026-10-06)
-- URL: https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju.html
+- URL: https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju
 - Summary: Comparing a 2 km city walk (22-25 minutes, ~2,600 steps, 0 €) against waiting in traffic. Walking that distance 3 times per week adds up to 300+ km per year.
 
 ### 13.5. November and Wet Asphalt (2026-09-24)
-- URL: https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts.html
+- URL: https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts
 - Summary: Practical cold and wet weather setup: 3 clothing layers at +2 °C, dry shoes waiting by the door, reflectors for visibility, and the 3-minute rule for stepping out in darkness and rain.
 
 ### 13.6. Morning Step Before the Screen (2026-09-10)
-- URL: https://trittt.lv/en/blogs/rita-solis-pirms-ekrana.html
+- URL: https://trittt.lv/en/blogs/rita-solis-pirms-ekrana
 - Summary: A 15-minute morning walk before opening phone notifications or email (~1,500 steps), paired with evening preparation and a shorter 5-minute rain option.
 
 ## 14. Frequently Asked Questions (FAQ, EN)
@@ -252,18 +252,18 @@ Email `waltwalter.design@gmail.com` or use the English contact form at https://t
 ### All 14 Canonical Web Pages
 1. https://trittt.lv/
 2. https://trittt.lv/en/
-3. https://trittt.lv/blogs/novelc-austinas-klusums.html
-4. https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas.html
-5. https://trittt.lv/blogs/saruna-soli-ejam-divata.html
-6. https://trittt.lv/blogs/taksis-vel-mekle-vaditaju.html
-7. https://trittt.lv/blogs/novembris-un-slapjs-asfalts.html
-8. https://trittt.lv/blogs/rita-solis-pirms-ekrana.html
-9. https://trittt.lv/en/blogs/novelc-austinas-klusums.html
-10. https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas.html
-11. https://trittt.lv/en/blogs/saruna-soli-ejam-divata.html
-12. https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju.html
-13. https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts.html
-14. https://trittt.lv/en/blogs/rita-solis-pirms-ekrana.html
+3. https://trittt.lv/blogs/novelc-austinas-klusums
+4. https://trittt.lv/blogs/zone-2-bez-fitnesa-dramas
+5. https://trittt.lv/blogs/saruna-soli-ejam-divata
+6. https://trittt.lv/blogs/taksis-vel-mekle-vaditaju
+7. https://trittt.lv/blogs/novembris-un-slapjs-asfalts
+8. https://trittt.lv/blogs/rita-solis-pirms-ekrana
+9. https://trittt.lv/en/blogs/novelc-austinas-klusums
+10. https://trittt.lv/en/blogs/zone-2-bez-fitnesa-dramas
+11. https://trittt.lv/en/blogs/saruna-soli-ejam-divata
+12. https://trittt.lv/en/blogs/taksis-vel-mekle-vaditaju
+13. https://trittt.lv/en/blogs/novembris-un-slapjs-asfalts
+14. https://trittt.lv/en/blogs/rita-solis-pirms-ekrana
 
 ### Direct Resources and Contacts
 - APK Package: https://trittt.lv/assets/downloads/Trittt_V1.0.apk
