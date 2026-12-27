@@ -987,6 +987,10 @@
             <p class="mt-4 text-[15px] leading-[24px] text-[#E9FFED]/75 max-w-xs">
               Klusa telpa ikdienas pastaigai. Ej savā ritmā, bez sacensības, trokšņa un liekas steigas.
             </p>
+            <p class="mt-3 text-[13px] leading-[20px] text-[#E9FFED]/65">
+              Izstrādātājs: Valts Valters · Rīga, Latvija<br />
+              <a href="mailto:waltwalter.design@gmail.com" class="hover:text-[#18E762] transition-colors">waltwalter.design@gmail.com</a>
+            </p>
           </div>
 
           <nav aria-label="Kājenes navigācija" class="lg:col-span-2">
@@ -1034,10 +1038,10 @@
         </div>
 
         <div class="border-t border-[#E9FFED]/12 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px] leading-[20px] text-[#E9FFED]/65">
-          <p>© 2026 Trittt · Latvija</p>
+          <p>© 2026 Trittt · Latvija · <a href="../privacy" class="hover:text-[#18E762] transition-colors">Privātuma politika</a></p>
           <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
             <span>Tavi soļi paliek tikai pie tevis.</span>
-            <a href="#" class="inline-flex items-center gap-1 text-[#E9FFED]/85 hover:text-[#18E762] transition-colors whitespace-nowrap">
+            <a href="#top" class="inline-flex items-center gap-1 text-[#E9FFED]/85 hover:text-[#18E762] transition-colors whitespace-nowrap">
               <span>Uz augšu</span>
               <span aria-hidden="true">↑</span>
             </a>
@@ -1137,7 +1141,7 @@
         history.replaceState(null, '', path + window.location.search);
       }
       document.addEventListener('click', function (e) {
-        var link = e.target.closest('a[href="#"]');
+        var link = e.target.closest('a[href="#"], a[href="#top"]');
         if (!link) return;
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: 'smooth' });

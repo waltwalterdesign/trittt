@@ -165,7 +165,7 @@
       "url": "https://trittt.lv/en/",
       "downloadUrl": "https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk",
       "installUrl": "https://trittt.lv/en/#preview",
-      "permissions": "android.permission.ACTIVITY_RECOGNITION",
+      "permissions": "android.permission.ACTIVITY_RECOGNITION, android.permission.FOREGROUND_SERVICE_HEALTH, android.permission.WAKE_LOCK, android.permission.POST_NOTIFICATIONS",
       "isAccessibleForFree": true,
       "description": "A quiet offline Android companion for daily walks: four clear screens, a home screen widget, local multi-year history, and a calm body measurement overview.",
       "featureList": [
@@ -300,7 +300,7 @@
           "name": "How do I install the Trittt app (APK), and is it safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Download Trittt_v1.0.1.apk and open it from your notifications or file manager. If Android asks for permission to install apps from your browser, allow it once in your settings. The app requests only one permission, access to your phone's step sensor (ACTIVITY_RECOGNITION), and has no internet permission at all."
+            "text": "Download Trittt_v1.0.1.apk (package lv.trittt.app) and open it from your notifications or file manager. If Android asks for permission to install apps from your browser, allow it once in your settings. The app uses only ACTIVITY_RECOGNITION, FOREGROUND_SERVICE_HEALTH, WAKE_LOCK, and POST_NOTIFICATIONS, with zero INTERNET and zero GPS permissions. You can verify this anytime in Android Settings > Apps > Trittt > Permissions."
           }
         },
         {
@@ -332,7 +332,7 @@
           "name": "Is Trittt available on iPhone (iOS) or Google Play, and what does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Trittt is completely free (€0) with no ads, subscriptions, or paid tiers. You can download it directly from this website as an Android 8.0+ installation file (Trittt_v1.0.1.apk, ~20 MB). The app is not distributed on Google Play, and there is no iPhone (iOS) version available at the moment."
+            "text": "Trittt is completely free (€0) with no ads, subscriptions, or paid tiers. The app (lv.trittt.app) is currently in Google Play closed testing; meanwhile, the Android 8.0+ installation file (Trittt_v1.0.1.apk, ~20 MB) is available directly on this website. There is no iPhone (iOS) version at the moment."
           }
         }
       ]
@@ -1491,7 +1491,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-11-14">14 November 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   Take off your headphones: how 20 quiet minutes clear a crowded head
@@ -1526,7 +1526,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-11-02">2 November 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   Zone 2 without the fitness drama: how a steady stride keeps you in shape
@@ -1561,7 +1561,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-10-19">19 October 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   Talking in stride: why real conversations come easier side by side
@@ -1596,7 +1596,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-10-06">6 October 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   Your ride is still looking for a driver. You'd be halfway there by now.
@@ -1631,7 +1631,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-09-24">24 September 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   November, wet asphalt, and morning mist: how to keep going
@@ -1666,7 +1666,7 @@
                 <div class="flex items-center gap-2 text-[12px] leading-[16px] text-[#E9FFED]/80">
                   <time datetime="2026-09-10">10 September 2026</time>
                   <span aria-hidden="true">·</span>
-                  <span>7 min read</span>
+                  <span>8 min read</span>
                 </div>
                 <h3 class="mt-2 text-[20px] leading-[28px] text-[#E9FFED] [text-wrap:balance]">
                   Morning steps before the first screen: how 15 minutes outside settle your day
@@ -1897,7 +1897,7 @@
             </button>
             <p
               class="mt-2.5 text-[12px] leading-[16px] sm:text-[16px] sm:leading-[24px] text-[#E9FFED]/80 tabular-nums">
-              €0 · Android 8.0+ · v1.0 · ~20 MB · No account, no ads
+              €0 · Android 8.0+ · v1.0.1 · ~20 MB · No account, no ads
             </p>
           </div>
         </div>
@@ -2024,7 +2024,7 @@
                 </span>
               </summary>
               <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
-                Download Trittt_v1.0.1.apk and open it from your notifications or file manager. If Android asks for permission to install apps from your browser, allow it once in your settings. The app requests only one permission, access to your phone's step sensor (ACTIVITY_RECOGNITION), and has no internet permission at all.
+                Download Trittt_v1.0.1.apk (package <code>lv.trittt.app</code>) and open it from your notifications or file manager. If Android asks for permission to install apps from your browser, allow it once in your settings. The app uses only <code>ACTIVITY_RECOGNITION</code>, <code>FOREGROUND_SERVICE_HEALTH</code>, <code>WAKE_LOCK</code>, and <code>POST_NOTIFICATIONS</code>, with zero <code>INTERNET</code> and zero GPS permissions. You can verify this anytime in Android <strong>Settings &gt; Apps &gt; Trittt &gt; Permissions</strong>. Full list in our <a href="../privacy" class="underline underline-offset-4 hover:text-[#227E5A]">Privacy Policy</a>.
               </div>
             </details>
 
@@ -2100,7 +2100,7 @@
                 </span>
               </summary>
               <div class="px-5 sm:px-6 pb-4 sm:pb-5 pr-12 text-[16px] leading-[24px] text-[#0A261B]/85">
-                Trittt is completely free (€0) with no ads, subscriptions, or paid tiers. You can download it directly from this website as an Android 8.0+ installation file (Trittt_v1.0.1.apk, ~20 MB). The app is not distributed on Google Play, and there is no iPhone (iOS) version available at the moment.
+                Trittt is completely free (€0) with no ads, subscriptions, or paid tiers. The app (<code>lv.trittt.app</code>) is currently in Google Play closed testing; meanwhile, the Android 8.0+ installation file (Trittt_v1.0.1.apk, ~20 MB) is available directly on this website. There is no iPhone (iOS) version at the moment.
               </div>
             </details>
           </div>
@@ -2205,11 +2205,7 @@
                 </div>
 
                 <p id="contact-error" role="alert"
-                  class="hidden rounded-[14px] bg-[#0A261B]/85 border border-[#18E762]/50 px-4 py-2.5 text-[13px] leading-[20px] text-[#E9FFED]">
-                  Could not send right now. Try again or
-                  <a id="contact-mailto-fallback" href="mailto:waltwalter.design@gmail.com"
-                    class="text-[#18E762] underline underline-offset-4">open your email app</a>.
-                </p>
+                  class="hidden rounded-[14px] bg-[#0A261B]/85 border border-[#18E762]/50 px-4 py-2.5 text-[13px] leading-[20px] text-[#E9FFED]"></p>
 
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
                   <button id="contact-submit-btn" type="submit"
@@ -2251,6 +2247,10 @@
             </a>
             <p class="mt-4 text-[15px] leading-[24px] text-[#E9FFED]/75 max-w-xs">
               A quiet space for your daily walk. Move at your own pace, free of contests, noise, and unnecessary rush.
+            </p>
+            <p class="mt-3 text-[13px] leading-[20px] text-[#E9FFED]/65">
+              Developer: Valts Valters · Riga, Latvia<br />
+              <a href="mailto:waltwalter.design@gmail.com" class="hover:text-[#18E762] transition-colors">waltwalter.design@gmail.com</a>
             </p>
           </div>
 
@@ -2328,7 +2328,7 @@
 
         <div
           class="border-t border-[#E9FFED]/12 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px] leading-[20px] text-[#E9FFED]/65">
-          <p>© 2026 Trittt · Latvia</p>
+          <p>© 2026 Trittt · Latvia · <a href="../privacy" class="hover:text-[#18E762] transition-colors">Privacy Policy</a></p>
           <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
             <span>Your steps stay yours alone.</span>
             <a href="#top"
@@ -2931,7 +2931,7 @@
       const contactSuccess = document.getElementById('contact-success');
       const contactSuccessText = document.getElementById('contact-success-text');
       const contactError = document.getElementById('contact-error');
-      const contactMailtoFallback = document.getElementById('contact-mailto-fallback');
+      let lastMailtoHref = 'mailto:' + CONTACT_EMAIL;
       const contactSubmitBtn = document.getElementById('contact-submit-btn');
       const inputName = document.getElementById('contact-name');
       const inputEmail = document.getElementById('contact-email');
@@ -2992,7 +2992,8 @@
           encodeURIComponent(subject) +
           '&body=' +
           encodeURIComponent("Name: " + name + '\n' + "Email: " + email + '\n\n' + message);
-        contactMailtoFallback.setAttribute('href', mailtoHref);
+        lastMailtoHref = mailtoHref;
+        contactError.textContent = '';
         contactError.classList.add('hidden');
 
         if (window.location.protocol === 'file:') {
@@ -3035,6 +3036,7 @@
         setFieldError(inputName, errorName, '');
         setFieldError(inputEmail, errorEmail, '');
         setFieldError(inputMessage, errorMessage, '');
+        contactError.textContent = '';
         contactError.classList.add('hidden');
         contactSuccess.classList.add('hidden');
         contactForm.classList.remove('hidden');
