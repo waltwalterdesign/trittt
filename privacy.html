@@ -507,18 +507,62 @@
       var buttons = document.querySelectorAll("[data-set-lang]");
       var blocks = document.querySelectorAll("[data-lang-block]");
       var backLink = document.getElementById("back-link");
+      var brandLink = document.querySelector(".brand-link");
 
       function setLang(lang) {
-        document.documentElement.lang = lang;
+        var normalized = lang === "lv" ? "lv" : "en";
+        document.documentElement.lang = normalized;
+        document.title = normalized === "lv"
+          ? "Privātuma politika · Trittt (lv.trittt.app)"
+          : "Privacy Policy · Trittt (lv.trittt.app)";
         buttons.forEach(function (btn) {
-          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === lang);
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === normalized);
         });
         blocks.forEach(function (block) {
-          block.classList.toggle("active", block.getAttribute("data-lang-block") === lang);
+          block.classList.toggle("active", block.getAttribute("data-lang-block") === normalized);
         });
         if (backLink) {
-          backLink.textContent = lang === "lv" ? "Uz sākumlapu" : "Back to site";
+          backLink.textContent = normalized === "lv" ? "Uz sākumlapu" : "Back to site";
+          backLink.setAttribute("href", normalized === "lv" ? "./" : "./en/");
         }
+        if (brandLink) {
+          brandLink.setAttribute("href", normalized === "lv" ? "./" : "./en/");
+          brandLink.setAttribute("aria-label", normalized === "lv" ? "Trittt sākumlapa" : "Trittt Home");
+        }
+      }
+
+      function detectInitialLang() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var queryLang = params.get("lang");
+          if (queryLang === "lv" || queryLang === "en") {
+            return queryLang;
+          }
+        } catch (e) {}
+
+        var ref = document.referrer || "";
+        if (ref) {
+          try {
+            var refUrl = new URL(ref);
+            var isTrittt = refUrl.hostname === "trittt.lv" || refUrl.hostname.endsWith(".trittt.lv");
+            if (isTrittt || (window.location.origin !== "null" && refUrl.origin === window.location.origin)) {
+              if (refUrl.pathname === "/en" || refUrl.pathname.indexOf("/en/") === 0) {
+                return "en";
+              }
+              return "lv";
+            }
+          } catch (e) {
+            if (ref.indexOf("/en/") !== -1) return "en";
+            if (ref.indexOf("trittt.lv") !== -1) return "lv";
+          }
+        }
+
+        var browserLang = (navigator.language || "").toLowerCase();
+        if (browserLang.indexOf("lv") === 0) {
+          return "lv";
+        }
+
+        return "en";
       }
 
       buttons.forEach(function (btn) {
@@ -526,6 +570,8 @@
           setLang(btn.getAttribute("data-set-lang"));
         });
       });
+
+      setLang(detectInitialLang());
     })();
   </script>
 </body>
