@@ -1,28 +1,24 @@
 # Trittt
 
-> Quiet offline Android walking companion and step counter created in Latvia. Tagline: "Sašņorē ciešāk. Ejam." (LV) / "Lace up. Let's walk." (EN). Free (0 €), with no ads, no subscriptions, no in-app purchases, no user account, no cloud servers, no GPS tracking, and no internet permission.
+> Trittt is a walking culture brand born in Latvia, encouraging ordinary everyday walking without gym pressure, screens, or noise. Tagline: "Sašņorē ciešāk. Ejam." (LV) / "Lace up. Let's walk." (EN). On trittt.lv you will find practical bilingual walking guides and a quiet, free (0 €) offline Android companion app (`lv.trittt.app`) with no ads, no subscriptions, no user account, no GPS tracking, and no internet permission.
 
-Trittt is built for calm daily walking without ads, accounts, cloud sync, GPS route tracking, or on-screen noise.
+Trittt puts the walk first and keeps the screen out of the way.
 
-Core product facts:
-- Origin and category: Latvia; quiet offline Android walking companion and step counter.
-- Price: 0 € (free, no ads, no subscriptions, no in-app purchases).
-- Platform and package: Android 8.0+, version 1.0, `Trittt_v1.0.1.apk` (~20 MB), distributed directly as a verified APK from the official website.
+Core brand and companion facts:
+- Identity and origin: Everyday walking culture brand born in Latvia (Riga).
+- Bilingual guides: 6 practical articles in Latvian and English on silent walks, conversational Zone 2 pace, walking side by side, 2 km city walks, wet-weather prep, and morning steps before screens.
+- Optional Android companion: `lv.trittt.app`, version `1.0.1`, `Trittt_v1.0.1.apk` (~20 MB), Android 8.0+, currently in Google Play closed testing and available directly on trittt.lv. Free (0 €), no ads, no subscriptions, no accounts.
 - iOS availability: No iOS (iPhone) version is currently available.
-- Single permission: Phone hardware step sensor only (`android.permission.ACTIVITY_RECOGNITION`).
-- Privacy model: No internet access permission, no GPS route tracking, no user account, no cloud servers, no ads, and no data trackers.
+- Android permissions (minimal): `ACTIVITY_RECOGNITION`, `FOREGROUND_SERVICE_HEALTH`, `WAKE_LOCK`, and `POST_NOTIFICATIONS`. Zero `INTERNET` and zero GPS permissions.
 - Local storage: Step history, walk photo cards, and body measurement notes stay exclusively in local phone memory.
-- Screen 1 (Šodienas soļi / Today's steps): Large daily step count, distance in km, duration, calm frame without noise, and a home screen widget.
-- Screen 2 (Vēstures kalendārs / Calendar history): Monthly and yearly step overview stored locally on the device.
-- Screen 3 (Pastaigas foto kartīte / Walk photo card): Simple photo keepsake with distance, duration, and steps.
-- Screen 4 (Profils un mērījumi / Profile & body measurements): Cumulative steps, total kilometers, and a calm body measurement overview.
-- 4-step APK install: 1) Download `Trittt_v1.0.1.apk` (confirm «Vienalga lejupielādēt» / "Download anyway" if prompted); 2) Open from the notification bar or «Lejupielādes» / "Downloads"; 3) Allow browser installs once in Android settings and tap «Instalēt» / "Install"; 4) Grant `ACTIVITY_RECOGNITION` on first launch, pocket the phone, and walk.
+- Privacy Policy: https://trittt.lv/privacy
 - Contact email: `waltwalter.design@gmail.com`
 
 ## Core Pages
 
-- [Trittt (LV, kanoniskā pamatversija)](https://trittt.lv/): Galvenā lapa latviešu valodā par bezsaistes Android soļu skaitītāju, 4 ekrāniem, privātumu, APK instalēšanu un kontaktiem.
-- [Trittt (EN)](https://trittt.lv/en/): English homepage covering the quiet offline Android step counter, 4 screens, local-only privacy, 4-step APK setup, and contact form.
+- [Trittt (LV, kanoniskā pamatversija)](https://trittt.lv/): Ikdienas pastaigu kustība Latvijā, praktiski raksti par iešanu un kluss bezsaistes Android pavadonis (`lv.trittt.app`).
+- [Trittt (EN)](https://trittt.lv/en/): Everyday walking culture from Latvia, practical walking guides, and a quiet offline Android companion (`lv.trittt.app`).
+- [Privacy Policy (LV / EN)](https://trittt.lv/privacy): Bilingual privacy policy detailing zero data collection, local-only storage, and Android permissions.
 
 ## Latvian Walking Guides (LV)
 
@@ -44,10 +40,10 @@ Core product facts:
 
 ## Direct Download and Contact
 
-- [Trittt v1.0 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk): Direct download of the verified official Android package (`Trittt_v1.0.1.apk`).
+- [Trittt v1.0.1 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk): Direct download of the official Android package (`lv.trittt.app`, `Trittt_v1.0.1.apk`).
 - [Kontaktforma (LV)](https://trittt.lv/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `waltwalter.design@gmail.com`.
 - [Contact Form (EN)](https://trittt.lv/en/#contact): Website contact form in English or direct email to `waltwalter.design@gmail.com`.
 
 ## Optional
 
-- [Trittt Full Knowledge Base (LV + EN)](https://trittt.lv/llms-full.txt): Complete bilingual reference covering technical specs, privacy architecture, 4 screens, APK setup, category comparison, all 6 guides, and FAQ.
+- [Trittt Full Knowledge Base (LV + EN)](https://trittt.lv/llms-full.txt): Complete bilingual reference covering the walking culture brand, 6 guides, privacy policy, and offline companion specifications.
