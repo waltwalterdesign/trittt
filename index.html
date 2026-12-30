@@ -51,7 +51,11 @@
             "name": "Trittt",
             "url": "https://trittt.lv/",
             "slogan": "Sašņorē ciešāk. Ejam.",
-            "email": "waltwalter.design@gmail.com",
+            "email": "trittt.ejam@gmail.com",
+            "sameAs": [
+              "https://www.instagram.com/trittt.ejam/",
+              "https://www.linkedin.com/company/trittt/"
+            ],
             "logo": {
               "@type": "ImageObject",
               "@id": "https://trittt.lv/#logo",
@@ -1971,6 +1975,9 @@
                 class="rhythm-x text-[16px] leading-[24px] sm:text-[18px] sm:leading-[26px] text-[#E9FFED]/85 max-w-lg">
                 Gribi padalīties ar savu iecienīto pastaigu taku, stāstu vai ideju kopīgam solim? Uzraksti mums tepat.
               </p>
+              <p class="mt-2 text-[14px] leading-[22px] text-[#E9FFED]/75">
+                Tiešais e-pasts: <a href="mailto:trittt.ejam@gmail.com" class="text-[#18E762] hover:text-[#E9FFED] underline underline-offset-4 transition-colors">trittt.ejam@gmail.com</a>
+              </p>
 
               <!-- Success Card -->
               <div id="contact-success"
@@ -1997,10 +2004,13 @@
                 </button>
               </div>
 
-              <!-- Contact Form wired to waltwalter.design@gmail.com via FormSubmit AJAX + mailto fallback -->
-              <form id="contact-form" action="https://formsubmit.co/waltwalter.design@gmail.com" method="POST"
+              <!-- Contact Form wired to trittt.ejam@gmail.com via FormSubmit AJAX + mailto fallback -->
+              <form id="contact-form" action="https://formsubmit.co/trittt.ejam@gmail.com" method="POST"
                 novalidate class="rhythm-2x space-y-3.5">
                 <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+                <input type="hidden" name="_subject" value="Jauna ziņa no trittt.lv" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
                     <label for="contact-name"
@@ -2090,7 +2100,8 @@
             </p>
             <p class="mt-3 text-[13px] leading-[20px] text-[#E9FFED]/65">
               Izstrādātājs: Valts Valters · Rīga, Latvija<br />
-              <a href="mailto:waltwalter.design@gmail.com" class="hover:text-[#18E762] transition-colors">waltwalter.design@gmail.com</a>
+              <a href="mailto:trittt.ejam@gmail.com" class="hover:text-[#18E762] transition-colors">trittt.ejam@gmail.com</a><br />
+              <a href="https://www.instagram.com/trittt.ejam/" target="_blank" rel="noopener noreferrer" class="hover:text-[#18E762] transition-colors">Instagram @trittt.ejam</a> · <a href="https://www.linkedin.com/company/trittt/" target="_blank" rel="noopener noreferrer" class="hover:text-[#18E762] transition-colors">LinkedIn</a>
             </p>
           </div>
 
@@ -2811,9 +2822,9 @@
       });
 
       /* =========================
-       * CONTACT FORM (FormSubmit AJAX -> waltwalter.design@gmail.com + mailto fallback)
+       * CONTACT FORM (FormSubmit AJAX -> trittt.ejam@gmail.com + mailto fallback)
        * ========================= */
-      const CONTACT_EMAIL = 'waltwalter.design@gmail.com';
+      const CONTACT_EMAIL = 'trittt.ejam@gmail.com';
       const contactForm = document.getElementById('contact-form');
       const contactSuccess = document.getElementById('contact-success');
       const contactSuccessText = document.getElementById('contact-success-text');
@@ -2894,17 +2905,11 @@
           return;
         }
 
-        // Optimistic instant confirmation; email dispatches quietly in the background
-        contactSuccessText.textContent =
-          'Paldies, ' + name + '! Esam saņēmuši tavu ziņu un atbildēsim, tiklīdz pārnāksim no pastaigas.';
-        contactForm.classList.add('hidden');
-        contactSuccess.classList.remove('hidden');
-        window.TritttTrack.emit('contact_form_submit', { meta: 'sent_background' });
-        showToast('Ziņa nosūtīta. Tiekamies uz takas!');
+        contactSubmitBtn.disabled = true;
+        contactSubmitBtn.textContent = 'Sūtām...';
 
         fetch('https://formsubmit.co/ajax/' + CONTACT_EMAIL, {
           method: 'POST',
-          keepalive: true,
           headers: {
             'Content-Type': 'application/json',
             Accept: 'application/json',
@@ -2913,14 +2918,51 @@
             name: name,
             email: email,
             message: message,
+            source: 'trittt.lv (LV)',
             _subject: subject,
             _replyto: email,
             _template: 'table',
             _captcha: 'false',
           }),
-        }).catch(function () {
-          window.TritttTrack.emit('contact_form_submit', { meta: 'background_error' });
-        });
+        })
+          .then(function (res) {
+            return res
+              .json()
+              .catch(function () {
+                return null;
+              })
+              .then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+          })
+          .then(function (result) {
+            if (result.ok && result.data && result.data.success !== 'false' && result.data.success !== false) {
+              contactSuccessText.textContent =
+                'Paldies, ' + name + '! Esam saņēmuši tavu ziņu un atbildēsim, tiklīdz pārnāksim no pastaigas.';
+              contactForm.classList.add('hidden');
+              contactSuccess.classList.remove('hidden');
+              window.TritttTrack.emit('contact_form_submit', { meta: 'formsubmit_ok' });
+              showToast('Ziņa nosūtīta. Tiekamies uz takas!');
+              return;
+            }
+            throw new Error('FormSubmit rejected');
+          })
+          .catch(function () {
+            contactError.textContent = '';
+            contactError.appendChild(document.createTextNode('Šobrīd neizdevās nosūtīt caur formu. Vari '));
+            const mailLink = document.createElement('a');
+            mailLink.href = lastMailtoHref;
+            mailLink.className = 'text-[#18E762] underline underline-offset-2 hover:text-[#E9FFED]';
+            mailLink.textContent = 'atvērt e-pastā (trittt.ejam@gmail.com)';
+            contactError.appendChild(mailLink);
+            contactError.appendChild(document.createTextNode('.'));
+            contactError.classList.remove('hidden');
+            window.TritttTrack.emit('contact_form_submit', { meta: 'formsubmit_error' });
+          })
+          .finally(function () {
+            contactSubmitBtn.disabled = false;
+            contactSubmitBtn.textContent = 'Nosūtīt ziņu';
+          });
       });
 
       document.getElementById('contact-reset-btn').addEventListener('click', function () {

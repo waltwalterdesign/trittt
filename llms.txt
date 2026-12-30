@@ -12,7 +12,9 @@ Core brand and companion facts:
 - Android permissions (minimal): `ACTIVITY_RECOGNITION`, `FOREGROUND_SERVICE_HEALTH`, `WAKE_LOCK`, and `POST_NOTIFICATIONS`. Zero `INTERNET` and zero GPS permissions.
 - Local storage: Step history, walk photo cards, and body measurement notes stay exclusively in local phone memory.
 - Privacy Policy: https://trittt.lv/privacy
-- Contact email: `waltwalter.design@gmail.com`
+- Contact email: `trittt.ejam@gmail.com`
+- Instagram: https://www.instagram.com/trittt.ejam/ (`@trittt.ejam`)
+- LinkedIn: https://www.linkedin.com/company/trittt/
 
 ## Core Pages
 
@@ -41,8 +43,8 @@ Core brand and companion facts:
 ## Direct Download and Contact
 
 - [Trittt v1.0.1 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk): Direct download of the official Android package (`lv.trittt.app`, `Trittt_v1.0.1.apk`).
-- [Kontaktforma (LV)](https://trittt.lv/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `waltwalter.design@gmail.com`.
-- [Contact Form (EN)](https://trittt.lv/en/#contact): Website contact form in English or direct email to `waltwalter.design@gmail.com`.
+- [Kontaktforma (LV)](https://trittt.lv/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `trittt.ejam@gmail.com`.
+- [Contact Form (EN)](https://trittt.lv/en/#contact): Website contact form in English or direct email to `trittt.ejam@gmail.com`.
 
 ## Optional
 
