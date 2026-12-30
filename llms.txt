@@ -7,7 +7,7 @@ Trittt puts the walk first and keeps the screen out of the way.
 Core brand and companion facts:
 - Identity and origin: Everyday walking culture brand born in Latvia (Riga).
 - Bilingual guides: 6 practical articles in Latvian and English on silent walks, conversational Zone 2 pace, walking side by side, 2 km city walks, wet-weather prep, and morning steps before screens.
-- Optional Android companion: `lv.trittt.app`, version `1.0.1`, `Trittt_v1.0.1.apk` (~20 MB), Android 8.0+, currently in Google Play closed testing and available directly on trittt.lv. Free (0 €), no ads, no subscriptions, no accounts.
+- Optional Android companion: `lv.trittt.app`, version `1.0.2`, `Trittt_v1.0.2.apk` (~20 MB), Android 8.0+, currently in Google Play closed testing and available directly on trittt.lv. Free (0 €), no ads, no subscriptions, no accounts.
 - iOS availability: No iOS (iPhone) version is currently available.
 - Android permissions (minimal): `ACTIVITY_RECOGNITION`, `FOREGROUND_SERVICE_HEALTH`, `WAKE_LOCK`, and `POST_NOTIFICATIONS`. Zero `INTERNET` and zero GPS permissions.
 - Local storage: Step history, walk photo cards, and body measurement notes stay exclusively in local phone memory.
@@ -42,7 +42,7 @@ Core brand and companion facts:
 
 ## Direct Download and Contact
 
-- [Trittt v1.0.1 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.1.apk): Direct download of the official Android package (`lv.trittt.app`, `Trittt_v1.0.1.apk`).
+- [Trittt v1.0.2 APK (~20 MB, Android 8.0+)](https://trittt.lv/assets/downloads/Trittt_v1.0.2.apk): Direct download of the official Android package (`lv.trittt.app`, `Trittt_v1.0.2.apk`).
 - [Kontaktforma (LV)](https://trittt.lv/#kontakti): Saziņa vietnē latviešu valodā vai pa e-pastu `trittt.ejam@gmail.com`.
 - [Contact Form (EN)](https://trittt.lv/en/#contact): Website contact form in English or direct email to `trittt.ejam@gmail.com`.
 
